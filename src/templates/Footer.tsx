@@ -34,17 +34,20 @@ const Footer = () => (
             <div className="md:col-span-2 lg:col-span-2 space-y-8">
               <div className="flex items-center gap-3">
                 <Logo xl />
+                <span className="sm:text-2xl text-xl font-bold text-gray-900 font-heading">
+                  Vinícius Montagem
+                </span>
               </div>
 
               <div className="space-y-6">
                 <p className="text-gray-900 text-lg md:text-xl leading-relaxed max-w-lg">
-                  <span className="font-bold text-gray-900">Vinícius Montagem</span> em Ribeirão Preto SP.
+                  <span className="font-bold text-gray-900">Vinícius Montagem</span> em Aracaju SE.
                   <br /><span className="font-bold text-gray-900">Especializado em montagem e instalação</span> de móveis residenciais e corporativos.
                 </p>
 
                 <p className="text-gray-700 text-base md:text-lg leading-relaxed max-w-lg">
                   Atendimento em:
-                  <span className="font-bold text-gray-900"> Ribeirão Preto e região</span>. Qualidade e experiência em cada serviço.
+                  <span className="font-bold text-gray-900"> Aracaju e região</span>. Qualidade e experiência em cada serviço.
                 </p>
               </div>
 
@@ -116,7 +119,7 @@ const Footer = () => (
                     </svg>
                   </div>
                   <div>
-                    <p className="text-gray-900 font-bold text-lg">Ribeirão Preto e Região</p>
+                    <p className="text-gray-900 font-bold text-lg">Aracaju e Região</p>
                     <p className="text-gray-600 text-sm">Atendemos toda a região</p>
                   </div>
                 </div>
@@ -151,7 +154,7 @@ const Footer = () => (
                 <p className="text-gray-600 text-base md:text-lg">
                   © {new Date().getFullYear()}
                   <span className="font-bold text-gray-900"> Vinícius Montagem</span>
-                  <br />Ribeirão Preto SP • Todos os direitos reservados
+                  <br />Aracaju SE • Todos os direitos reservados
                 </p>
               </div>
             </div>

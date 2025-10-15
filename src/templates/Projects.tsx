@@ -4,7 +4,7 @@ import React from 'react';
 import { Section } from '../layout/Section';
 
 const Projects = () => {
-  // Lista de serviços com ícones e descrições - MANUTENÇÃO FOCADA
+  // Lista de serviços com ícones e descrições - MONTAGEM DE MÓVEIS
   const services = [
     {
       icon: (
@@ -30,72 +30,12 @@ const Projects = () => {
     {
       icon: (
         <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
-        </svg>
-      ),
-      title: "Montagem de Camas Hospitalares",
-      description: "Montagem especializada e profissional de camas hospitalares",
-      gradient: "from-purple-500 to-indigo-500"
-    },
-    {
-      icon: (
-        <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
         </svg>
       ),
       title: "Desmontagem e Remontagem",
       description: "Serviço de desmontagem e remontagem de móveis para mudanças",
       gradient: "from-red-500 to-pink-500"
-    },
-    {
-      icon: (
-        <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
-        </svg>
-      ),
-      title: "Instalação de Cortinas e Varais",
-      description: "Instalação profissional de cortinas e varais com qualidade",
-      gradient: "from-green-500 to-emerald-500"
-    },
-    {
-      icon: (
-        <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
-        </svg>
-      ),
-      title: "Instalação de Coifas e Exaustores",
-      description: "Instalação de coifas e exaustores com segurança e precisão",
-      gradient: "from-blue-500 to-cyan-500"
-    },
-    {
-      icon: (
-        <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z"/>
-        </svg>
-      ),
-      title: "Instalação de Chuveiro",
-      description: "Instalação profissional de chuveiros elétricos e eletrônicos",
-      gradient: "from-teal-500 to-blue-500"
-    },
-    {
-      icon: (
-        <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
-        </svg>
-      ),
-      title: "Troca de Tomadas",
-      description: "Troca e instalação de tomadas e interruptores com segurança",
-      gradient: "from-yellow-500 to-orange-500"
-    },
-    {
-      icon: (
-        <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/>
-        </svg>
-      ),
-      title: "Instalação de Ventilador de Teto",
-      description: "Instalação de ventiladores de teto com qualidade e precisão",
-      gradient: "from-cyan-500 to-blue-600"
     }
   ];
 
@@ -136,9 +76,9 @@ const Projects = () => {
                   <p className="text-xl lg:text-2xl text-gray-700 leading-relaxed max-w-5xl mx-auto">
                   Somos especializados em
                   <span className="font-bold text-gray-900"> montagem de móveis residenciais e corporativos</span>,
-                  <span className="font-bold text-gray-900"> camas hospitalares</span> e
-                  <span className="font-bold text-gray-900"> instalações</span> diversas.
-                  <br />Atendemos com qualidade <span className="font-bold text-gray-900">Ribeirão Preto e região</span>.
+                  além de
+                  <span className="font-bold text-gray-900"> desmontagem e remontagem</span> para mudanças.
+                  <br />Atendemos com qualidade <span className="font-bold text-gray-900">Aracaju e região</span>.
                 </p>
               </div>
             </div>
@@ -180,7 +120,7 @@ const Projects = () => {
                   </h3>
 
                   <p className="text-lg text-gray-300 mb-8 max-w-3xl mx-auto">
-                    Entre em contato agora para <strong>montagem de móveis residenciais e corporativos</strong>, <strong>camas hospitalares</strong> e <strong>instalações</strong> em Ribeirão Preto-SP.
+                    Entre em contato agora para <strong>montagem de móveis residenciais e corporativos</strong> e <strong>desmontagem/remontagem</strong> em Aracaju-SE.
                   </p>
 
                   <div className="flex flex-col sm:flex-row gap-4 justify-center">

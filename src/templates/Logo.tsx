@@ -16,8 +16,8 @@ const Logo = (props: ILogoProps) => {
         src="/logo.png"
         width={100}
         height={100}
-alt="Vinícius Montagem - Especialista em montagem de móveis residenciais e corporativos em Ribeirão Preto-SP"
-        className={`${props.xl ? 'w-20 sm:w-24 mt-2' : 'w-20 sm:w-24 mt-2'} object-contain`}
+alt="Vinícius Montagem - Especialista em montagem de móveis residenciais e corporativos em Aracaju-SE"
+        className={`${props.xl ? 'w-12 sm:w-16 mt-2' : 'w-12 sm:w-16 mt-2'} object-contain`}
         priority
       />
     </span>

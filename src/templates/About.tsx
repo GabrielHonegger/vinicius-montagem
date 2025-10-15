@@ -16,33 +16,30 @@ const FAQSection = () => (
     <div className="space-y-6 max-w-4xl mx-auto">
       <details className="bg-white rounded-xl border border-gray-200 p-6 group">
         <summary className="font-semibold sm:text-lg text-base text-gray-900 cursor-pointer list-none flex items-center justify-between">
-          Quais serviços de montagem de móveis você oferece em Ribeirão Preto?
+          Quais serviços de montagem de móveis você oferece em Aracaju?
           <svg className="w-5 h-5 text-gray-500 group-open:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
           </svg>
         </summary>
         <div className="mt-4 text-gray-700 leading-relaxed">
-          <p>Oferecemos serviços completos de <strong>montagem de móveis</strong> em Ribeirão Preto-SP, incluindo:</p>
+          <p>Oferecemos serviços completos de <strong>montagem de móveis</strong> em Aracaju-SE, incluindo:</p>
           <ul className="mt-3 ml-4 space-y-2">
-            <li>• Montagem de móveis residenciais e corporativos</li>
-            <li>• Montagem de camas hospitalares</li>
-            <li>• Desmontagem e remontagem para mudanças</li>
-            <li>• Instalação de cortinas e varais</li>
-            <li>• Instalação de coifas e exaustores</li>
-            <li>• Conserto e manutenção de móveis</li>
+            <li>• Montagem de móveis residenciais planejados e modulados</li>
+            <li>• Montagem de móveis corporativos para escritórios</li>
+            <li>• Desmontagem e remontagem de móveis para mudanças</li>
           </ul>
         </div>
       </details>
 
       <details className="bg-white rounded-xl border border-gray-200 p-6 group">
         <summary className="font-semibold sm:text-lg text-base text-gray-900 cursor-pointer list-none flex items-center justify-between">
-          Você atende toda a região de Ribeirão Preto?
+          Você atende toda a região de Aracaju?
           <svg className="w-5 h-5 text-gray-500 group-open:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
           </svg>
         </summary>
         <div className="mt-4 text-gray-700 leading-relaxed">
-          <p>Sim! Atendo toda a região de Ribeirão Preto-SP, incluindo cidades vizinhas. Levo meus serviços especializados de <strong>montagem de móveis</strong> diretamente até você, seja para montagem, desmontagem ou instalações em toda a área metropolitana.</p>
+          <p>Sim! Atendo toda a região de Aracaju-SE, incluindo cidades vizinhas. Levo meus serviços especializados de <strong>montagem de móveis</strong> diretamente até você, seja para montagem ou desmontagem/remontagem em toda a área metropolitana.</p>
         </div>
       </details>
 
@@ -155,7 +152,7 @@ const About = () => (
                     <svg className="w-5 h-5 text-primary-500" fill="currentColor" viewBox="0 0 20 20">
                       <path fillRule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clipRule="evenodd" />
                     </svg>
-                    <span className="text-base font-semibold">Ribeirão Preto, SP</span>
+                    <span className="text-base font-semibold">Aracaju, SE</span>
                   </div>
                 </div>
               </div>
@@ -163,7 +160,7 @@ const About = () => (
               {/* Content Section - Hero Style */}
               <div className="space-y-6">
                 <p className="text-lg text-gray-900 leading-relaxed">
-                  Trabalho com montagem de móveis há anos e o que mais me motiva é resolver os problemas dos meus clientes de forma rápida e eficiente. Seja montando móveis novos, fazendo mudanças ou instalações, meu foco está sempre em entregar um serviço bem feito, sem complicação. Atendo Ribeirão Preto e região com profissionalismo e compromisso.
+                  Trabalho com montagem de móveis há anos e o que mais me motiva é resolver os problemas dos meus clientes de forma rápida e eficiente. Seja montando móveis novos, fazendo mudanças ou instalações, meu foco está sempre em entregar um serviço bem feito, sem complicação. Atendo Aracaju e região com profissionalismo e compromisso.
                 </p>
               </div>
 
@@ -192,7 +189,7 @@ const About = () => (
                     <div className="relative">
                       <img
                         src="/sobre-nos.png"
-                        alt="Vinícius - Especialista em montagem de móveis residenciais e corporativos em Ribeirão Preto-SP"
+                        alt="Vinícius - Especialista em montagem de móveis residenciais e corporativos em Aracaju-SE"
                         className="w-full h-auto rounded-lg"
                       />
                     </div>

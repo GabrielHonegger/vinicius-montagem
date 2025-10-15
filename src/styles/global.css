@@ -515,7 +515,7 @@
   /* Minimalist Navbar Styles */
   .navbar-link {
     @apply inline-flex items-center gap-2 px-4 py-2 text-base font-semibold rounded-lg transition-all duration-300;
-    @apply text-white hover:text-primary-500 hover:bg-white/5;
+    @apply text-gray-900 hover:text-primary-500 hover:bg-gray-50;
     font-family: 'Nunito Sans', sans-serif;
     letter-spacing: 0.01em;
   }
@@ -528,6 +528,6 @@
 
   /* Instagram link styling - minimalist */
   .navbar-instagram {
-    @apply text-white hover:text-primary-500 transition-colors duration-300 flex items-center gap-2;
+    @apply text-gray-900 hover:text-primary-500 transition-colors duration-300 flex items-center gap-2;
   }
 }

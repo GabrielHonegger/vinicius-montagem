@@ -81,7 +81,7 @@ const Freight = () => (
                 </div>
                 <div>
                   <h4 className="text-sm sm:text-xl font-bold text-gray-900 mb-1 sm:mb-2">Cobertura Regional</h4>
-                  <p className="text-xs sm:text-base text-gray-600">Atendemos Joinville e região com qualidade</p>
+                  <p className="text-xs sm:text-base text-gray-600">Atendemos Aracaju e região com qualidade</p>
                 </div>
               </div>
 

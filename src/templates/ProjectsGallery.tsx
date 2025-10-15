@@ -53,8 +53,8 @@ const ProjectsGallery = () => (
               <div className="aspect-square relative overflow-hidden">
                 {/* Project Image */}
                 <img
-                  src="/project1.jpg"
-                  alt="Guarda-roupa casal premium - Projeto de montagem de móveis planejados realizado em Ribeirão Preto-SP"
+                  src="/project1.jpeg"
+                  alt="Guarda-roupa casal premium - Projeto de montagem de móveis planejados realizado em Aracaju-SE"
                   className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent"></div>
@@ -70,7 +70,7 @@ const ProjectsGallery = () => (
               <div className="aspect-square relative overflow-hidden">
                 {/* Project Image */}
                 <img
-                  src="/project2.jpg"
+                  src="/project2.jpeg"
                   alt="Cozinha planejada completa - Montagem de cozinha planejada realizada por Vinícius Montagem"
                   className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                 />
@@ -87,8 +87,8 @@ const ProjectsGallery = () => (
               <div className="aspect-square relative overflow-hidden">
                 {/* Project Image */}
                 <img
-                  src="/project3.jpg"
-                  alt="Escritório corporativo - Montagem de móveis corporativos em Ribeirão Preto"
+                  src="/project3.jpeg"
+                  alt="Escritório corporativo - Montagem de móveis corporativos em Aracaju"
                   className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent"></div>
@@ -104,8 +104,8 @@ const ProjectsGallery = () => (
               <div className="aspect-square relative overflow-hidden">
                 {/* Project Image */}
                 <img
-                  src="/project4.jpg"
-                  alt="Dormitório infantil - Montagem de móveis infantis realizada em Ribeirão Preto-SP"
+                  src="/project4.jpeg"
+                  alt="Dormitório infantil - Montagem de móveis infantis realizada em Aracaju-SE"
                   className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent"></div>
@@ -121,8 +121,8 @@ const ProjectsGallery = () => (
               <div className="aspect-square relative overflow-hidden">
                 {/* Project Image */}
                 <img
-                  src="/project5.jpg"
-                  alt="Sala de estar moderna - Montagem de móveis para sala de estar em Ribeirão Preto-SP"
+                  src="/project5.jpeg"
+                  alt="Sala de estar moderna - Montagem de móveis para sala de estar em Aracaju-SE"
                   className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent"></div>
@@ -138,8 +138,8 @@ const ProjectsGallery = () => (
               <div className="aspect-square relative overflow-hidden">
                 {/* Project Image */}
                 <img
-                  src="/project6.png"
-                  alt="Closet master premium - Montagem de closet planejado em Ribeirão Preto-SP"
+                  src="/project6.jpeg"
+                  alt="Closet master premium - Montagem de closet planejado em Aracaju-SE"
                   className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent"></div>

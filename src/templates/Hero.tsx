@@ -21,17 +21,17 @@ const Hero = () => (
     <div className="relative z-50">
       <NavbarTwoColumns logo={<Logo xl />}>
         <li>
-          <Link href="#projetos" className="text-white hover:text-primary-500 font-semibold px-4 py-2 transition-colors duration-300 rounded-lg hover:bg-white/5">
+          <Link href="#projetos" className="text-gray-900 hover:text-primary-500 font-semibold px-4 py-2 transition-colors duration-300 rounded-lg hover:bg-gray-50">
             Serviços
           </Link>
         </li>
         <li>
-          <Link href="#projetos-gallery" className="text-white hover:text-primary-500 font-semibold px-4 py-2 transition-colors duration-300 rounded-lg hover:bg-white/5">
+          <Link href="#projetos-gallery" className="text-gray-900 hover:text-primary-500 font-semibold px-4 py-2 transition-colors duration-300 rounded-lg hover:bg-gray-50">
             Galeria
           </Link>
         </li>
         <li>
-          <Link href="#sobre" className="text-white hover:text-primary-500 font-semibold px-4 py-2 transition-colors duration-300 rounded-lg hover:bg-white/5">
+          <Link href="#sobre" className="text-gray-900 hover:text-primary-500 font-semibold px-4 py-2 transition-colors duration-300 rounded-lg hover:bg-gray-50">
             Sobre
           </Link>
         </li>
@@ -40,7 +40,7 @@ const Hero = () => (
             href="https://www.instagram.com/viniciusmoveis._/"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-white hover:text-primary-500 block sm:hidden px-4 transition-colors duration-300"
+            className="text-gray-900 hover:text-primary-500 block sm:hidden px-4 transition-colors duration-300"
           >
             <span className="flex items-center gap-2">
               <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
@@ -69,7 +69,7 @@ const Hero = () => (
             href="https://www.instagram.com/viniciusmoveis._/"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-white hover:text-primary-500 ml-2 hidden sm:block transition-colors duration-300 navbar-instagram"
+            className="text-gray-900 hover:text-primary-500 ml-2 hidden sm:block transition-colors duration-300 navbar-instagram"
           >
             <span className="flex items-center gap-2">
               <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
@@ -114,7 +114,7 @@ const Hero = () => (
                 Olá! Sou Vinícius
               </p>
               <p className="text-lg text-gray-700 leading-relaxed">
-                <span className="font-semibold text-gray-900">Especialista em montagem de móveis residenciais e corporativos</span> em Ribeirão Preto e região.
+                <span className="font-semibold text-gray-900">Especialista em montagem de móveis residenciais e corporativos</span> em Aracaju-SE e região.
               </p>
             </div>
 
@@ -181,22 +181,11 @@ const Hero = () => (
               <div className="group bg-white/80 backdrop-blur-sm border-2 border-gray-200 hover:border-primary-500 rounded-2xl p-6 transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
                 <div className="w-12 h-12 bg-gradient-to-br from-primary-500 to-primary-600 rounded-xl flex items-center justify-center mb-4 shadow-lg shadow-primary-500/20">
                   <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/>
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
                   </svg>
                 </div>
-                <h4 className="font-black text-gray-900 text-lg mb-2">Camas Hospitalares</h4>
-                <p className="text-sm text-gray-600 leading-snug">Montagem especializada</p>
-              </div>
-
-              {/* Service 4 */}
-              <div className="group bg-white/80 backdrop-blur-sm border-2 border-gray-200 hover:border-primary-500 rounded-2xl p-6 transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
-                <div className="w-12 h-12 bg-gradient-to-br from-primary-500 to-primary-600 rounded-xl flex items-center justify-center mb-4 shadow-lg shadow-primary-500/20">
-                  <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
-                  </svg>
-                </div>
-                <h4 className="font-black text-gray-900 text-lg mb-2">Instalações</h4>
-                <p className="text-sm text-gray-600 leading-snug">Cortinas, varais, coifas, chuveiro, trocas de tomada e ventilador de teto</p>
+                <h4 className="font-black text-gray-900 text-lg mb-2">Corporativo</h4>
+                <p className="text-sm text-gray-600 leading-snug">Escritórios e empresas</p>
               </div>
             </div>
           </div>

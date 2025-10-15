@@ -9,10 +9,10 @@ const StructuredData = () => {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "name": "Vinícius Montagem",
-    "alternateName": "Montagem de Móveis Ribeirão Preto",
+    "alternateName": "Montagem de Móveis Aracaju",
     "url": "https://paulomontadormoveis.com.br",
     "logo": "https://paulomontadormoveis.com.br/logo2-white-bg.png",
-    "description": "Especializado em montagem de móveis residenciais e corporativos, camas hospitalares, conserto de móveis, desmontagem para mudanças, instalação de cortinas, varais, coifas, exaustores, chuveiro, troca de tomadas e ventilador de teto em Ribeirão Preto-SP",
+    "description": "Especializado em montagem, desmontagem e remontagem de móveis residenciais e corporativos em Aracaju-SE",
     "founder": {
       "@type": "Person",
       "name": "Vinícius Montagem"
@@ -20,20 +20,20 @@ const StructuredData = () => {
     "foundingDate": "2020",
     "areaServed": {
       "@type": "Place",
-      "name": "Ribeirão Preto",
-      "addressRegion": "SP",
+      "name": "Aracaju",
+      "addressRegion": "SE",
       "addressCountry": "BR"
     },
     "address": {
       "@type": "PostalAddress",
-      "addressLocality": "Ribeirão Preto",
-      "addressRegion": "SP",
+      "addressLocality": "Aracaju",
+      "addressRegion": "SE",
       "addressCountry": "BR"
     },
     "geo": {
       "@type": "GeoCoordinates",
-      "latitude": -21.1767,
-      "longitude": -47.8208
+      "latitude": -10.9472,
+      "longitude": -37.0731
     },
     "telephone": "(79) 9927-0962",
     "contactPoint": {
@@ -55,28 +55,15 @@ const StructuredData = () => {
       "Montagem de móveis",
       "Montagem de móveis residenciais",
       "Montagem de móveis corporativos",
-      "Montagem de camas hospitalares",
-      "Desmontagem para mudanças",
-      "Instalação de cortinas",
-      "Instalação de varais",
-      "Instalação de coifas e exaustores",
-      "Instalação de chuveiro",
-      "Troca de tomadas",
-      "Instalação de ventilador de teto"
+      "Desmontagem e remontagem de móveis"
     ],
     "knowsAbout": [
       "montagem de móveis",
       "montagem de móveis planejados",
       "montagem de móveis modulados",
-      "camas hospitalares",
       "desmontagem e remontagem",
-      "instalação de cortinas",
-      "instalação de varais",
-      "instalação de coifas",
       "móveis corporativos",
-      "instalação de chuveiro",
-      "troca de tomadas",
-      "ventilador de teto"
+      "móveis residenciais"
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
@@ -102,48 +89,8 @@ const StructuredData = () => {
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Montagem de camas hospitalares",
-            "description": "Montagem especializada de camas hospitalares"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
             "name": "Desmontagem e remontagem",
             "description": "Serviço de desmontagem e remontagem de móveis para mudanças"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Instalação de cortinas e varais",
-            "description": "Instalação profissional de cortinas, varais, coifas e exaustores"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Instalação de chuveiro",
-            "description": "Instalação profissional de chuveiros elétricos e eletrônicos"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Troca de tomadas",
-            "description": "Troca e instalação de tomadas e interruptores com segurança"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Instalação de ventilador de teto",
-            "description": "Instalação de ventiladores de teto com qualidade e precisão"
           }
         }
       ]
@@ -233,14 +180,14 @@ const Meta = (props: IMetaProps) => {
               url: `${router.basePath}/logo2-white-bg.png`,
               width: 200,
               height: 200,
-              alt: 'Vinícius Montagem | Montagem e Instalação em Ribeirão Preto',
+              alt: 'Vinícius Montagem | Montagem e Instalação em Aracaju',
             },
           ],
         }}
         additionalMetaTags={[
           {
             name: 'keywords',
-            content: 'montagem de móveis, montador de móveis, montagem de móveis em Ribeirão Preto, montador de móveis em Ribeirão Preto, móveis planejados, montagem de camas hospitalares, desmontagem e remontagem, instalação de cortinas, instalação de varais, instalação de chuveiro, troca de tomadas, ventilador de teto, Ribeirão Preto, São Paulo'
+            content: 'montagem de móveis, montador de móveis, montagem de móveis em Aracaju, montador de móveis em Aracaju, móveis planejados, desmontagem e remontagem, móveis residenciais, móveis corporativos, Aracaju, Sergipe'
           },
           {
             name: 'robots',
@@ -252,19 +199,19 @@ const Meta = (props: IMetaProps) => {
           },
           {
             name: 'geo.region',
-            content: 'BR-SP'
+            content: 'BR-SE'
           },
           {
             name: 'geo.placename',
-            content: 'Ribeirão Preto'
+            content: 'Aracaju'
           },
           {
             name: 'geo.position',
-            content: '-21.1767;-47.8208'
+            content: '-10.9472;-37.0731'
           },
           {
             name: 'ICBM',
-            content: '-21.1767, -47.8208'
+            content: '-10.9472, -37.0731'
           }
         ]}
       />

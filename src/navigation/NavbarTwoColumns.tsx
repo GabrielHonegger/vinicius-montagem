@@ -79,15 +79,18 @@ const NavbarTwoColumns = (props: INavbarProps) => {
   };
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-[#111827] border-b border-gray-800 shadow-lg">
+    <nav className="fixed top-0 left-0 right-0 z-50 sm:py-2 py-4 transition-all duration-300 bg-white border-b border-gray-200 shadow-lg">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-22">
           {/* Left: Logo */}
           <div className="flex items-center">
-            <Link href="/" className="group">
-              <div className="duration-300 text-white hover:scale-105 transition-all">
+            <Link href="/" className="group flex items-center sm:gap-3 gap-2">
+              <div className="duration-300 text-gray-900 hover:scale-105 transition-all">
                 {props.logo}
               </div>
+              <span className="sm:text-xl text-lg font-bold text-gray-900 font-heading">
+                Vinícius Montagem
+              </span>
             </Link>
           </div>
 
@@ -100,7 +103,7 @@ const NavbarTwoColumns = (props: INavbarProps) => {
 
             {/* CTA Links - Clean Style */}
             {ctaLinks && ctaLinks.length > 0 ? (
-              <div className="flex items-center space-x-3 pl-4 border-l border-gray-700">
+              <div className="flex items-center space-x-3 pl-4 border-l border-gray-200">
                 {ctaLinks}
               </div>
             ) : null}
@@ -110,7 +113,7 @@ const NavbarTwoColumns = (props: INavbarProps) => {
           <div className="lg:hidden flex justify-end">
             <button
               onClick={toggleMenu}
-              className="inline-flex items-center justify-center p-2.5 rounded-lg transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary-500 text-white hover:text-primary-500 hover:bg-white/5"
+              className="inline-flex items-center justify-center p-2.5 rounded-lg transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary-500 text-gray-900 hover:text-primary-500 hover:bg-gray-50"
               aria-label="Toggle menu"
             >
               <svg
@@ -136,7 +139,7 @@ const NavbarTwoColumns = (props: INavbarProps) => {
             isMenuOpen ? 'max-h-[32rem] opacity-100 pb-4' : 'max-h-0 opacity-0'
           } overflow-hidden`}
         >
-          <div className="bg-gray-800/50 rounded-lg mt-3 border border-gray-700 p-4 shadow-lg">
+          <div className="bg-gray-50 rounded-lg mt-3 border border-gray-200 p-4 shadow-lg">
             <ul className="flex flex-col space-y-6">
               {renderChildrenWithCloseMenu(props.children)}
             </ul>

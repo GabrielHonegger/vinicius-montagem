@@ -1,26 +1,19 @@
 export const AppConfig = {
-  site_name: 'Vinícius Montagem | Montagem e Instalação em Ribeirão Preto',
+  site_name: 'Vinícius Montagem | Montagem e Instalação em Aracaju',
   title:
-    'Vinícius Montagem | Montagem e Instalação em Ribeirão Preto',
+    'Vinícius Montagem | Montagem e Instalação em Aracaju',
   description:
-    'Vinícius Montagem em Ribeirão Preto SP. Especializado em montagem de móveis residenciais e corporativos, camas hospitalares, conserto de móveis, desmontagem para mudanças, instalação de cortinas, varais, coifas, exaustores, chuveiro, troca de tomadas e ventilador de teto.',
+    'Vinícius Montagem em Aracaju SE. Especializado em montagem, desmontagem e remontagem de móveis residenciais e corporativos.',
   locale: 'pt-BR',
   phone: '(79) 9927-0962',
   address:
-    'Atendendo Ribeirão Preto e toda a região',
+    'Atendendo Aracaju e toda a região',
   rating: '5.0',
   reviews_count: '0',
   services: [
     'Montagem de móveis residenciais',
     'Montagem de móveis corporativos',
-    'Montagem de camas hospitalares',
-    'Conserto e manutenção de móveis',
-    'Desmontagem e remontagem para mudanças',
-    'Instalação de cortinas e varais',
-    'Instalação de coifas e exaustores',
-    'Instalação de chuveiro',
-    'Troca de tomadas',
-    'Instalação de ventilador de teto'
+    'Desmontagem e remontagem para mudanças'
   ],
   business_hours: {
     monday: 'Aberto 24 horas',
