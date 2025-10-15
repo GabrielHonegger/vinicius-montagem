@@ -160,7 +160,7 @@ const About = () => (
               {/* Content Section - Hero Style */}
               <div className="space-y-6">
                 <p className="text-lg text-gray-900 leading-relaxed">
-                  Trabalho com montagem de móveis há anos e o que mais me motiva é resolver os problemas dos meus clientes de forma rápida e eficiente. Seja montando móveis novos, fazendo mudanças ou instalações, meu foco está sempre em entregar um serviço bem feito, sem complicação. Atendo Aracaju e região com profissionalismo e compromisso.
+                  Atuo no ramo de montagem de móveis há vários anos e minha maior satisfação é solucionar as necessidades dos meus clientes com agilidade e qualidade. Seja na montagem de mobiliários novos, em transferências ou em instalações diversas, minha prioridade é sempre oferecer um trabalho impecável, de maneira descomplicada. Presto serviços em Aracaju e arredores com dedicação e responsabilidade.
                 </p>
               </div>
 
