@@ -126,7 +126,7 @@ const About = () => (
                       {/* Simple Photo */}
                       <div className="relative">
                         <img
-                          src="/sobre-nos.png"
+                          src="/sobre-nos.jpg"
                           alt="Vinícius Montagem - Especialista em Montagem de Móveis"
                           className="w-full h-auto rounded-lg"
                         />
@@ -188,7 +188,7 @@ const About = () => (
                     {/* Simple Photo */}
                     <div className="relative">
                       <img
-                        src="/sobre-nos.png"
+                        src="/sobre-nos.jpg"
                         alt="Vinícius - Especialista em montagem de móveis residenciais e corporativos em Aracaju-SE"
                         className="w-full h-auto rounded-lg"
                       />
