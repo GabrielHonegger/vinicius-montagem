@@ -13,10 +13,6 @@ const Footer = () => (
         backgroundSize: '80px 80px',
       }}></div>
       
-      {/* Gradient Orbs */}
-      <div className="absolute top-0 left-1/4 w-[600px] h-[600px] bg-primary-500 rounded-full blur-[120px] opacity-10 animate-pulse"></div>
-      <div className="absolute bottom-0 right-1/3 w-[500px] h-[500px] bg-primary-500 rounded-full blur-[100px] opacity-5"></div>
-      
       {/* Geometric Shapes */}
       <div className="absolute top-1/4 right-10 w-24 h-24 border-4 border-primary-500/20 rounded-lg rotate-12"></div>
       <div className="absolute bottom-1/3 left-20 w-32 h-32 border-4 border-gray-200 rounded-full"></div>

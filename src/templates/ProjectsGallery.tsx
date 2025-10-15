@@ -25,7 +25,7 @@ const ProjectsGallery = () => (
         <div className="max-w-7xl mx-auto w-full">
 
           {/* Header Section - Hero Style */}
-          <div className="text-center mb-16">
+          <div className="text-center sm:mb-16 mb-8">
 
             {/* Main Title - Hero Style Typography */}
             <div className="mb-6 space-y-2">
@@ -33,13 +33,6 @@ const ProjectsGallery = () => (
                 <span className="block text-gray-900 mb-2">GALERIA DE</span>
                 <span className="block text-gray-900 mt-2">SERVIÇOS</span>
               </h2>
-            </div>
-
-            {/* Description */}
-            <div className="max-w-2xl mx-auto mb-8">
-              <p className="text-sm sm:text-base md:text-lg text-gray-600 leading-relaxed">
-                Veja o resultado de quem trabalha com precisão e profissionalismo.
-              </p>
             </div>
           </div>
 

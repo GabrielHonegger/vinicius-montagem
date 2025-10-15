@@ -88,7 +88,7 @@ const Hero = () => (
     </div>
 
     {/* Hero Content - Centered Modern Layout */}
-    <div className="relative z-40 h-screen flex items-center justify-center px-4 sm:px-6 lg:px-8 pt-20 pb-8">
+    <div className="relative z-40 flex items-center justify-center px-4 sm:px-6 lg:px-8 sm:pt-32 pt-28 pb-8">
       <div className="max-w-5xl mx-auto w-full text-center">
         
         {/* Status Badge */}
