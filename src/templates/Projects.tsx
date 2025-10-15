@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import React from 'react';
 
@@ -13,19 +14,10 @@ const Projects = () => {
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
         </svg>
       ),
-      title: "Montagem de Móveis Residenciais",
-      description: "Montagem completa de móveis planejados e modulados para residências",
-      gradient: "from-orange-500 to-orange-600"
-    },
-    {
-      icon: (
-        <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"/>
-        </svg>
-      ),
-      title: "Montagem de Móveis Corporativos",
-      description: "Montagem especializada de móveis para escritórios e ambientes corporativos",
-      gradient: "from-emerald-500 to-green-500"
+      title: "Montagem de Móveis",
+      description: "Montagem completa de móveis planejados e modulados para residências e escritórios",
+      gradient: "from-orange-500 to-orange-600",
+      image: "/servico1.webp"
     },
     {
       icon: (
@@ -35,7 +27,8 @@ const Projects = () => {
       ),
       title: "Desmontagem e Remontagem",
       description: "Serviço de desmontagem e remontagem de móveis para mudanças",
-      gradient: "from-red-500 to-pink-500"
+      gradient: "from-red-500 to-pink-500",
+      image: "/servico2.jpg"
     }
   ];
 
@@ -83,28 +76,38 @@ const Projects = () => {
             </div>
 
             {/* Services Grid - Hero Style */}
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10 mb-20">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10 mb-20 max-w-4xl mx-auto">
               {services.map((service, index) => (
                 <div
                   key={index}
-                  className="group bg-white/80 backdrop-blur-sm border-2 border-gray-200 hover:border-primary-500 rounded-2xl p-6 transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
+                  className="group bg-white/80 backdrop-blur-sm border-2 border-gray-200 hover:border-primary-500 rounded-2xl overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
                 >
-                  <div className="space-y-3">
-                    {/* Icon Container - Same as Hero services */}
-                    <div className="w-12 h-12 bg-gradient-to-br from-primary-500 to-primary-600 rounded-xl flex items-center justify-center mb-4 shadow-lg shadow-primary-500/20">
+                  {/* Image Section */}
+                  <div className="relative h-48 sm:h-56 overflow-hidden">
+                    <Image
+                      src={service.image}
+                      alt={service.title}
+                      fill
+                      className="object-cover transition-transform duration-300 group-hover:scale-110"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-gray-900/60 to-transparent"></div>
+                    
+                    {/* Icon Container - Positioned over image */}
+                    <div className="absolute bottom-4 left-4 w-12 h-12 bg-gradient-to-br from-primary-500 to-primary-600 rounded-xl flex items-center justify-center shadow-lg shadow-primary-500/30">
                       <div className="text-white">
                         {React.cloneElement(service.icon, { className: "w-6 h-6" })}
                       </div>
                     </div>
+                  </div>
 
-                    <div>
-                      <h3 className="font-black text-gray-900 text-lg mb-2">
-                        {service.title}
-                      </h3>
-                      <p className="text-sm text-gray-600 leading-snug">
-                        {service.description}
-                      </p>
-                    </div>
+                  {/* Content Section */}
+                  <div className="p-6">
+                    <h3 className="font-black text-gray-900 text-lg mb-2">
+                      {service.title}
+                    </h3>
+                    <p className="text-sm text-gray-600 leading-snug">
+                      {service.description}
+                    </p>
                   </div>
                 </div>
               ))}
