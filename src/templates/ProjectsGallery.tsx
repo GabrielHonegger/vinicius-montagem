@@ -31,14 +31,14 @@ const ProjectsGallery = () => (
             <div className="mb-6 space-y-2">
               <h2 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-black leading-[0.85] tracking-tighter">
                 <span className="block text-gray-900 mb-2">GALERIA DE</span>
-                <span className="block text-gray-900 mt-2">PROJETOS</span>
+                <span className="block text-gray-900 mt-2">SERVIÇOS</span>
               </h2>
             </div>
 
             {/* Description */}
             <div className="max-w-2xl mx-auto mb-8">
               <p className="text-sm sm:text-base md:text-lg text-gray-600 leading-relaxed">
-                Conheça alguns dos <span className="font-bold text-gray-900">projetos realizados</span> e veja a <span className="font-bold text-gray-900">qualidade excepcional</span> do trabalho entregue.
+                Veja o resultado de quem trabalha com precisão e profissionalismo.
               </p>
             </div>
           </div>

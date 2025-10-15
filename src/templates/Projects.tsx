@@ -118,11 +118,11 @@ const Projects = () => {
               <div className="bg-gray-900 rounded-2xl p-8 lg:p-10 text-center">
                 <div className="space-y-4">
                   <h3 className="text-2xl font-bold text-white mb-4">
-                    MONTE SEUS MÓVEIS<br />COM PROFISSIONALISMO!
+                    Seu móvel montado com eficiência e segurança!
                   </h3>
 
                   <p className="text-lg text-gray-300 mb-8 max-w-3xl mx-auto">
-                    Entre em contato agora para <strong>montagem de móveis residenciais e corporativos</strong> e <strong>desmontagem/remontagem</strong> em Aracaju-SE.
+                    Atendimento em Aracaju-SE para montagem e desmontagem de móveis residenciais e empresariais. Solicite seu orçamento e tenha seu ambiente pronto em poucas horas.
                   </p>
 
                   <div className="flex flex-col sm:flex-row gap-4 justify-center">

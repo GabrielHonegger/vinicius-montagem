@@ -30,16 +30,15 @@ const Banner = () => (
             {/* Main Title - Hero Style Typography */}
             <div className="mb-6 space-y-2">
               <h2 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-black leading-[0.85] tracking-tighter">
-                <span className="block text-gray-900 mb-2">SOLUÇÃO</span>
-                <span className="block text-gray-900 mt-2">RÁPIDA E</span>
-                <span className="block text-gray-900 mt-2">EFICIENTE</span>
+                <span className="block text-gray-900 mb-2">QUALIDADE E AGILIDADE</span>
+                <span className="block text-gray-900 mt-2">EM CADA MONTAGEM</span>
               </h2>
             </div>
 
             {/* Description */}
             <div className="max-w-2xl mx-auto mb-8">
               <p className="text-sm sm:text-base md:text-lg text-gray-600 leading-relaxed">
-                <span className="text-gray-900 font-bold">Vinícius Montagem</span> está pronto para montar e instalar seus móveis com <span className="text-gray-900 font-bold">qualidade, precisão e dedicação total</span>.
+                Com experiência e dedicação, <span className="text-gray-900 font-bold">Vinícius Montagem</span> garante um serviço rápido, seguro e feito com excelência.
               </p>
             </div>
 
