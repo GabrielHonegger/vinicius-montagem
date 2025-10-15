@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@200;300;400;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@200;300;400;600;700;800;900&family=Domine:wght@400;500;600;700&display=swap');
 
 @tailwind base;
 
@@ -7,14 +7,18 @@
 @tailwind utilities;
 
 :root {
-  --primary-color: #f59e0b;
+  --primary-color: #FA702F;
   --secondary-color: #111827; /* gray-900 */
-  --gn-gradient: linear-gradient(135deg, #f59e0b 0%, #f59e0b 100%);
+  --gn-gradient: linear-gradient(135deg, #FA702F 0%, #FA702F 100%);
 }
 
 @layer base {
   body {
     @apply scroll-smooth font-['Nunito_Sans'];
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
   }
 }
 
@@ -425,7 +429,7 @@
   }
 
   ::-webkit-scrollbar-thumb {
-    background: #f59e0b;
+    background: #FA702F;
     border-radius: 4px;
   }
 
@@ -511,19 +515,19 @@
   /* Minimalist Navbar Styles */
   .navbar-link {
     @apply inline-flex items-center gap-2 px-4 py-2 text-base font-semibold rounded-lg transition-all duration-300;
-    @apply text-white hover:text-amber-500 hover:bg-white/5;
+    @apply text-white hover:text-primary-500 hover:bg-white/5;
     font-family: 'Nunito Sans', sans-serif;
     letter-spacing: 0.01em;
   }
 
   /* WhatsApp button styling - minimalist */
   .navbar-whatsapp {
-    @apply bg-amber-500 hover:bg-amber-600 text-gray-900 px-5 py-2.5 rounded-lg font-bold transition-all duration-300 flex items-center gap-2 hover:shadow-lg hover:shadow-amber-500/30;
+    @apply bg-primary-500 hover:bg-primary-600 text-gray-900 px-5 py-2.5 rounded-lg font-bold transition-all duration-300 flex items-center gap-2 hover:shadow-lg hover:shadow-primary-500/30;
     font-family: 'Nunito Sans', sans-serif;
   }
 
   /* Instagram link styling - minimalist */
   .navbar-instagram {
-    @apply text-white hover:text-amber-500 transition-colors duration-300 flex items-center gap-2;
+    @apply text-white hover:text-primary-500 transition-colors duration-300 flex items-center gap-2;
   }
 }

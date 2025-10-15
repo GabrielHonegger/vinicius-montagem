@@ -5,9 +5,9 @@ const WhatsAppFloat = () => {
     <div className="fixed bottom-4 right-4 z-40 sm:bottom-6 sm:right-6">
       <div className="relative flex items-center">
         <Link
-          href="https://api.whatsapp.com/send?phone=5516988750863&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis%20com%20Paulo%20S%C3%A9rgio%20Braz!"
+          href="https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis%20com%20Vin%C3%ADcius%20Montagem!"
           className="flex size-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg transition-all duration-300 hover:bg-opacity-90 sm:size-16"
-          aria-label="WhatsApp Paulo Montador de Móveis - Paulo Sérgio Braz - Montagem de Móveis"
+          aria-label="WhatsApp Vinícius Montagem - Montagem de Móveis"
           target="_blank"
           rel="noopener noreferrer"
         >

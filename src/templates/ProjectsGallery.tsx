@@ -1,16 +1,16 @@
 import { Section } from '../layout/Section';
 
 const ProjectsGallery = () => (
-  <div id="projetos-gallery" className="relative min-h-screen overflow-hidden bg-gradient-to-br from-white via-gray-50 to-amber-50">
+  <div id="projetos-gallery" className="relative min-h-screen overflow-hidden bg-gradient-to-br from-white via-gray-50 to-primary-50">
     {/* Dynamic Background Elements */}
     <div className="absolute inset-0">
       {/* Large Diagonal Accent */}
-      <div className="absolute -top-40 -right-40 w-[800px] h-[800px] bg-amber-500/10 rounded-full blur-3xl"></div>
+      <div className="absolute -top-40 -right-40 w-[800px] h-[800px] bg-primary-500/10 rounded-full blur-3xl"></div>
       <div className="absolute top-1/3 left-0 w-[500px] h-[500px] bg-gray-900/5 rounded-full blur-3xl -translate-x-1/3"></div>
 
       {/* Diagonal Lines Pattern */}
       <div className="absolute inset-0 opacity-[0.02]" style={{
-        backgroundImage: `repeating-linear-gradient(45deg, #f59e0b 0px, #f59e0b 2px, transparent 2px, transparent 60px)`,
+        backgroundImage: `repeating-linear-gradient(45deg, #FA702F 0px, #FA702F 2px, transparent 2px, transparent 60px)`,
       }}></div>
     </div>
 
@@ -21,8 +21,8 @@ const ProjectsGallery = () => (
           {/* Header Section - Hero Style */}
           <div className="text-center mb-16">
             {/* Badge */}
-            <div className="inline-flex items-center gap-2 px-4 py-2 bg-amber-500/10 border border-amber-500/20 rounded-full mb-8">
-              <div className="w-2 h-2 bg-amber-500 rounded-full animate-pulse"></div>
+            <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary-500/10 border border-primary-500/20 rounded-full mb-8">
+              <div className="w-2 h-2 bg-primary-500 rounded-full animate-pulse"></div>
               <span className="text-sm font-bold text-gray-900">Galeria de Projetos</span>
             </div>
 
@@ -32,14 +32,14 @@ const ProjectsGallery = () => (
                 <span className="block text-gray-900 mb-4">
                   PROJETOS
                 </span>
-                <span className="block bg-gradient-to-r from-amber-500 to-amber-600 bg-clip-text text-transparent">
+                <span className="block bg-gradient-to-r from-primary-500 to-primary-600 bg-clip-text text-transparent">
                   REALIZADOS
                 </span>
               </h2>
 
               <p className="text-xl lg:text-2xl text-gray-700 leading-relaxed max-w-4xl mx-auto">
                 Conheça alguns dos <span className="font-bold text-gray-900">projetos realizados</span> por
-                <span className="font-bold text-amber-600"> Paulo Montador de Móveis</span> e veja a
+                <span className="font-bold text-primary-600"> Vinícius Montagem</span> e veja a
                 <span className="font-bold text-gray-900"> qualidade excepcional</span> do trabalho entregue
               </p>
             </div>
@@ -61,8 +61,8 @@ const ProjectsGallery = () => (
               </div>
 
               {/* Hover Effects - Hero Style */}
-              <div className="absolute inset-0 bg-amber-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-              <div className="pointer-events-none absolute inset-0 border-2 border-transparent group-hover:border-amber-500/30 transition-all duration-300 rounded-2xl" />
+              <div className="absolute inset-0 bg-primary-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="pointer-events-none absolute inset-0 border-2 border-transparent group-hover:border-primary-500/30 transition-all duration-300 rounded-2xl" />
             </div>
 
             {/* Project 2 */}
@@ -71,15 +71,15 @@ const ProjectsGallery = () => (
                 {/* Project Image */}
                 <img
                   src="/project2.jpg"
-                  alt="Cozinha planejada completa - Montagem de cozinha planejada realizada por Paulo Montador de Móveis"
+                  alt="Cozinha planejada completa - Montagem de cozinha planejada realizada por Vinícius Montagem"
                   className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent"></div>
               </div>
 
               {/* Hover Effects - Hero Style */}
-              <div className="absolute inset-0 bg-amber-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-              <div className="pointer-events-none absolute inset-0 border-2 border-transparent group-hover:border-amber-500/30 transition-all duration-300 rounded-2xl" />
+              <div className="absolute inset-0 bg-primary-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="pointer-events-none absolute inset-0 border-2 border-transparent group-hover:border-primary-500/30 transition-all duration-300 rounded-2xl" />
             </div>
 
             {/* Project 3 */}
@@ -95,8 +95,8 @@ const ProjectsGallery = () => (
               </div>
 
               {/* Hover Effects - Hero Style */}
-              <div className="absolute inset-0 bg-amber-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-              <div className="pointer-events-none absolute inset-0 border-2 border-transparent group-hover:border-amber-500/30 transition-all duration-300 rounded-2xl" />
+              <div className="absolute inset-0 bg-primary-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="pointer-events-none absolute inset-0 border-2 border-transparent group-hover:border-primary-500/30 transition-all duration-300 rounded-2xl" />
             </div>
 
             {/* Project 4 */}
@@ -112,8 +112,8 @@ const ProjectsGallery = () => (
               </div>
 
               {/* Hover Effects - Hero Style */}
-              <div className="absolute inset-0 bg-amber-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-              <div className="pointer-events-none absolute inset-0 border-2 border-transparent group-hover:border-amber-500/30 transition-all duration-300 rounded-2xl" />
+              <div className="absolute inset-0 bg-primary-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="pointer-events-none absolute inset-0 border-2 border-transparent group-hover:border-primary-500/30 transition-all duration-300 rounded-2xl" />
             </div>
 
             {/* Project 5 */}
@@ -129,8 +129,8 @@ const ProjectsGallery = () => (
               </div>
 
               {/* Hover Effects - Hero Style */}
-              <div className="absolute inset-0 bg-amber-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-              <div className="pointer-events-none absolute inset-0 border-2 border-transparent group-hover:border-amber-500/30 transition-all duration-300 rounded-2xl" />
+              <div className="absolute inset-0 bg-primary-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="pointer-events-none absolute inset-0 border-2 border-transparent group-hover:border-primary-500/30 transition-all duration-300 rounded-2xl" />
             </div>
 
             {/* Project 6 */}
@@ -146,8 +146,8 @@ const ProjectsGallery = () => (
               </div>
 
               {/* Hover Effects - Hero Style */}
-              <div className="absolute inset-0 bg-amber-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-              <div className="pointer-events-none absolute inset-0 border-2 border-transparent group-hover:border-amber-500/30 transition-all duration-300 rounded-2xl" />
+              <div className="absolute inset-0 bg-primary-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="pointer-events-none absolute inset-0 border-2 border-transparent group-hover:border-primary-500/30 transition-all duration-300 rounded-2xl" />
             </div>
 
           </div>

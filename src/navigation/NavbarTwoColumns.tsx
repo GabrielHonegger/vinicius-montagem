@@ -110,7 +110,7 @@ const NavbarTwoColumns = (props: INavbarProps) => {
           <div className="lg:hidden flex justify-end">
             <button
               onClick={toggleMenu}
-              className="inline-flex items-center justify-center p-2.5 rounded-lg transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-amber-500 text-white hover:text-amber-500 hover:bg-white/5"
+              className="inline-flex items-center justify-center p-2.5 rounded-lg transition-colors duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary-500 text-white hover:text-primary-500 hover:bg-white/5"
               aria-label="Toggle menu"
             >
               <svg

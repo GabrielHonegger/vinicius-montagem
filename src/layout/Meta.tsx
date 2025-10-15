@@ -8,14 +8,14 @@ const StructuredData = () => {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    "name": "Paulo Montador de Móveis",
+    "name": "Vinícius Montagem",
     "alternateName": "Montagem de Móveis Ribeirão Preto",
     "url": "https://paulomontadormoveis.com.br",
     "logo": "https://paulomontadormoveis.com.br/logo2-white-bg.png",
     "description": "Especializado em montagem de móveis residenciais e corporativos, camas hospitalares, conserto de móveis, desmontagem para mudanças, instalação de cortinas, varais, coifas, exaustores, chuveiro, troca de tomadas e ventilador de teto em Ribeirão Preto-SP",
     "founder": {
       "@type": "Person",
-      "name": "Paulo Sérgio Braz"
+      "name": "Vinícius Montagem"
     },
     "foundingDate": "2020",
     "areaServed": {
@@ -35,10 +35,10 @@ const StructuredData = () => {
       "latitude": -21.1767,
       "longitude": -47.8208
     },
-    "telephone": "(16) 98875-0863",
+    "telephone": "(79) 9927-0962",
     "contactPoint": {
       "@type": "ContactPoint",
-      "telephone": "(16) 98875-0863",
+      "telephone": "(79) 9927-0962",
       "contactType": "customer service",
       "availableLanguage": "Portuguese"
     },
@@ -233,7 +233,7 @@ const Meta = (props: IMetaProps) => {
               url: `${router.basePath}/logo2-white-bg.png`,
               width: 200,
               height: 200,
-              alt: 'Paulo Montador de Móveis | Montagem e Instalação em Ribeirão Preto',
+              alt: 'Vinícius Montagem | Montagem e Instalação em Ribeirão Preto',
             },
           ],
         }}
@@ -248,7 +248,7 @@ const Meta = (props: IMetaProps) => {
           },
           {
             name: 'author',
-            content: 'Paulo Montador de Móveis - Paulo Sérgio Braz'
+            content: 'Vinícius Montagem'
           },
           {
             name: 'geo.region',

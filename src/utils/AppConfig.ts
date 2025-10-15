@@ -1,11 +1,11 @@
 export const AppConfig = {
-  site_name: 'Paulo Montador de Móveis | Montagem e Instalação em Ribeirão Preto',
+  site_name: 'Vinícius Montagem | Montagem e Instalação em Ribeirão Preto',
   title:
-    'Paulo Montador de Móveis | Montagem e Instalação em Ribeirão Preto',
+    'Vinícius Montagem | Montagem e Instalação em Ribeirão Preto',
   description:
-    'Paulo Montador de Móveis em Ribeirão Preto SP. Especializado em montagem de móveis residenciais e corporativos, camas hospitalares, conserto de móveis, desmontagem para mudanças, instalação de cortinas, varais, coifas, exaustores, chuveiro, troca de tomadas e ventilador de teto.',
+    'Vinícius Montagem em Ribeirão Preto SP. Especializado em montagem de móveis residenciais e corporativos, camas hospitalares, conserto de móveis, desmontagem para mudanças, instalação de cortinas, varais, coifas, exaustores, chuveiro, troca de tomadas e ventilador de teto.',
   locale: 'pt-BR',
-  phone: '(16) 98875-0863',
+  phone: '(79) 9927-0962',
   address:
     'Atendendo Ribeirão Preto e toda a região',
   rating: '5.0',
