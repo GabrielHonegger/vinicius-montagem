@@ -10,8 +10,6 @@ const StructuredData = () => {
     "@type": "LocalBusiness",
     "name": "Vinícius Montagem",
     "alternateName": "Montagem de Móveis Aracaju",
-    "url": "https://paulomontadormoveis.com.br",
-    "logo": "https://paulomontadormoveis.com.br/logo2-white-bg.png",
     "description": "Especializado em montagem, desmontagem e remontagem de móveis residenciais e corporativos em Aracaju-SE",
     "founder": {
       "@type": "Person",
