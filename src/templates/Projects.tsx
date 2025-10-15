@@ -40,17 +40,23 @@ const Projects = () => {
   ];
 
   return (
-    <div id="projetos" className="relative min-h-screen overflow-hidden bg-gradient-to-br from-white via-gray-50 to-primary-50">
-      {/* Dynamic Background Elements */}
+    <div id="projetos" className="relative min-h-screen overflow-hidden bg-white">
+      {/* Animated Background - Hero Style */}
       <div className="absolute inset-0">
-        {/* Large Diagonal Accent */}
-        <div className="absolute -top-40 -right-40 w-[800px] h-[800px] bg-primary-500/10 rounded-full blur-3xl"></div>
-        <div className="absolute top-1/3 left-0 w-[500px] h-[500px] bg-gray-900/5 rounded-full blur-3xl -translate-x-1/3"></div>
-
-        {/* Diagonal Lines Pattern */}
-        <div className="absolute inset-0 opacity-[0.02]" style={{
-          backgroundImage: `repeating-linear-gradient(45deg, #FA702F 0px, #FA702F 2px, transparent 2px, transparent 60px)`,
+        {/* Grid Pattern */}
+        <div className="absolute inset-0 opacity-[0.03]" style={{
+          backgroundImage: `linear-gradient(gray 1px, transparent 1px), linear-gradient(90deg, gray 1px, transparent 1px)`,
+          backgroundSize: '80px 80px',
         }}></div>
+        
+        {/* Gradient Orbs */}
+        <div className="absolute top-0 left-1/4 w-[600px] h-[600px] bg-primary-500 rounded-full blur-[120px] opacity-10 animate-pulse"></div>
+        <div className="absolute bottom-0 right-1/3 w-[500px] h-[500px] bg-primary-500 rounded-full blur-[100px] opacity-5"></div>
+        
+        {/* Geometric Shapes */}
+        <div className="absolute top-1/4 right-10 w-24 h-24 border-4 border-primary-500/20 rounded-lg rotate-12"></div>
+        <div className="absolute bottom-1/3 left-20 w-32 h-32 border-4 border-gray-200 rounded-full"></div>
+        <div className="absolute top-2/3 right-1/4 w-16 h-16 bg-primary-500/10 rounded-lg rotate-45"></div>
       </div>
 
       <Section>
@@ -59,26 +65,19 @@ const Projects = () => {
 
             {/* Header Section - Hero Style */}
             <div className="text-center mb-16">
-              {/* Badge */}
-              <div className="inline-flex items-center gap-2 px-4 py-2 bg-primary-500/10 border border-primary-500/20 rounded-full mb-8">
-                <div className="w-2 h-2 bg-primary-500 rounded-full animate-pulse"></div>
-                <span className="text-sm font-bold text-gray-900">Soluções Profissionais</span>
+
+              {/* Main Title - Hero Style Typography */}
+              <div className="mb-6 space-y-2">
+                <h2 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-black leading-[0.85] tracking-tighter">
+                  <span className="block text-gray-900 mb-2">SERVIÇOS</span>
+                  <span className="block text-gray-900 mt-2">REALIZADOS</span>
+                </h2>
               </div>
 
-              {/* Main Title - Same typography as Hero */}
-              <div className="space-y-6 sm:mb-12 mb-0">
-                <h2 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-black leading-tight">
-                  <span className="block text-gray-900 mb-4">
-                    SERVIÇOS REALIZADOS
-                  </span>
-                </h2>
-
-                  <p className="text-xl lg:text-2xl text-gray-700 leading-relaxed max-w-5xl mx-auto">
-                  Somos especializados em
-                  <span className="font-bold text-gray-900"> montagem de móveis residenciais e corporativos</span>,
-                  além de
-                  <span className="font-bold text-gray-900"> desmontagem e remontagem</span> para mudanças.
-                  <br />Atendemos com qualidade <span className="font-bold text-gray-900">Aracaju e região</span>.
+              {/* Description */}
+              <div className="max-w-2xl mx-auto mb-8">
+                <p className="text-sm sm:text-base md:text-lg text-gray-600 leading-relaxed">
+                Atendemos com qualidade Aracaju e região.
                 </p>
               </div>
             </div>
