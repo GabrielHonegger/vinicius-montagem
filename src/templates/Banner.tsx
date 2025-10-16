@@ -31,14 +31,14 @@ const Banner = () => (
             <div className="mb-6 space-y-2">
               <h2 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-black leading-[0.85] tracking-tighter">
                 <span className="block text-gray-900 mb-2">QUALIDADE E AGILIDADE</span>
-                <span className="block text-gray-900 mt-2">EM CADA MONTAGEM</span>
+                <span className="block text-gray-900 mt-2">EM CADA SERVIÇO</span>
               </h2>
             </div>
 
             {/* Description */}
             <div className="max-w-2xl mx-auto mb-8">
               <p className="text-sm sm:text-base md:text-lg text-gray-600 leading-relaxed">
-                Com experiência e dedicação, <span className="text-gray-900 font-bold">Vinícius Montagem</span> garante um serviço rápido, seguro e feito com excelência.
+                Com <span className="text-gray-900 font-bold">25 anos de experiência</span> em montagem, instalação, fabricação e marcenaria, <span className="text-gray-900 font-bold">Vinícius Montagem</span> garante um serviço rápido, seguro e feito com excelência.
               </p>
             </div>
 
