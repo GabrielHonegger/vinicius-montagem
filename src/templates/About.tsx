@@ -148,7 +148,7 @@ const About = () => (
               {/* Description */}
               <div className="max-w-2xl space-y-4">
                 <p className="text-sm sm:text-base md:text-lg text-gray-600 leading-relaxed">
-                  Atuo no ramo de <span className="text-gray-900 font-bold">montagem de móveis há vários anos</span> e minha maior satisfação é solucionar as necessidades dos meus clientes com agilidade e qualidade.
+                  Atuo no ramo de <span className="text-gray-900 font-bold">montagem de móveis há 25 anos</span> e minha maior satisfação é solucionar as necessidades dos meus clientes com agilidade e qualidade.
                 </p>
                 <p className="text-sm sm:text-base md:text-lg text-gray-600 leading-relaxed">
                   Seja na montagem de mobiliários novos, em transferências ou em instalações diversas, minha prioridade é sempre oferecer um <span className="text-gray-900 font-bold">trabalho impecável</span>, de maneira descomplicada.

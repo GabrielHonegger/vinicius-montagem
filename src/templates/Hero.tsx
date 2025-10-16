@@ -124,7 +124,7 @@ const Hero = () => (
         {/* Description */}
         <div className="max-w-2xl mx-auto mb-8">
           <p className="text-sm sm:text-base md:text-lg text-gray-400 leading-relaxed">
-            Especialista em <span className="text-white font-bold">montagem de móveis residenciais e corporativos</span>
+            Especialista em <span className="text-white font-bold">montagem de móveis residenciais e corporativos</span> com <span className="text-primary-500 font-bold">25 anos de experiência</span>
           </p>
         </div>
 
