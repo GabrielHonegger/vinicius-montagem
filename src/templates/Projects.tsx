@@ -39,7 +39,7 @@ const Projects = () => {
       title: "Conserto de Móveis",
       description: "Reparo e conserto de móveis danificados com qualidade profissional",
       gradient: "from-blue-500 to-blue-600",
-      image: "/servico1.webp"
+      image: "/servico3.jpg"
     },
     {
       icon: (
@@ -50,7 +50,7 @@ const Projects = () => {
       title: "Reparos e Manutenção",
       description: "Serviços de reparos e manutenção preventiva para seus móveis",
       gradient: "from-green-500 to-green-600",
-      image: "/servico2.jpg"
+      image: "/servico4.jpg"
     },
     {
       icon: (
@@ -61,7 +61,7 @@ const Projects = () => {
       title: "Móveis Modulados",
       description: "Especialização em montagem de móveis modulados de todas as marcas",
       gradient: "from-purple-500 to-purple-600",
-      image: "/servico1.webp"
+      image: "/servico5.jpg"
     },
     {
       icon: (
@@ -72,7 +72,7 @@ const Projects = () => {
       title: "Fabricação de Móveis",
       description: "Fabricação sob medida de móveis personalizados para seu ambiente",
       gradient: "from-yellow-500 to-yellow-600",
-      image: "/servico2.jpg"
+      image: "/servico6.jpg"
     },
     {
       icon: (
@@ -83,7 +83,7 @@ const Projects = () => {
       title: "Serviço de Marceneiro",
       description: "Trabalhos especializados de marcenaria para projetos sob medida",
       gradient: "from-indigo-500 to-indigo-600",
-      image: "/servico1.webp"
+      image: "/servico7.webp"
     },
     {
       icon: (
@@ -94,7 +94,7 @@ const Projects = () => {
       title: "Instalação de TV",
       description: "Instalação profissional de TV na parede com suportes fixos ou articulados",
       gradient: "from-pink-500 to-pink-600",
-      image: "/servico2.jpg"
+      image: "/servico8.jpg"
     },
     {
       icon: (
@@ -105,7 +105,7 @@ const Projects = () => {
       title: "Instalação de Ventilador de Teto",
       description: "Instalação segura e eficiente de ventiladores de teto",
       gradient: "from-cyan-500 to-cyan-600",
-      image: "/servico1.webp"
+      image: "/servico11.webp"
     },
     {
       icon: (
@@ -116,7 +116,7 @@ const Projects = () => {
       title: "Instalação de Fechadura Elétrica",
       description: "Instalação de fechaduras elétricas e sistemas de segurança",
       gradient: "from-teal-500 to-teal-600",
-      image: "/servico2.jpg"
+      image: "/servico9.jpg"
     },
     {
       icon: (
@@ -127,7 +127,7 @@ const Projects = () => {
       title: "Instalação de Chuveiro Elétrico",
       description: "Instalação e manutenção de chuveiros elétricos com segurança",
       gradient: "from-orange-500 to-red-500",
-      image: "/servico1.webp"
+      image: "/servico10.webp"
     }
   ];
 
