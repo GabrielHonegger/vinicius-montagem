@@ -148,14 +148,31 @@ const Footer = () => (
 
           {/* Bottom Section - Hero Style */}
           <div className="border-t border-gray-200 pt-8 md:pt-12">
-            <div className="flex flex-col md:flex-row justify-center items-center gap-6">
-              <div className="text-center md:text-left">
+            <div className="flex flex-col items-center gap-6">
+              <div className="text-center">
                 <p className="text-gray-600 text-base md:text-lg">
                   © {new Date().getFullYear()}
                   <span className="font-bold text-gray-900"> Vinícius Montagem</span>
                   <br />CNPJ: 36.889.740/0001-78
                   <br />Aracaju SE • Todos os direitos reservados
                 </p>
+              </div>
+              
+              {/* Legal Links */}
+              <div className="flex flex-wrap justify-center gap-4 md:gap-8 text-sm">
+                <Link
+                  href="/termos-de-uso"
+                  className="text-gray-600 hover:text-primary-500 transition-colors duration-300"
+                >
+                  Termos de Uso
+                </Link>
+                <span className="text-gray-300">•</span>
+                <Link
+                  href="/politica-de-privacidade"
+                  className="text-gray-600 hover:text-primary-500 transition-colors duration-300"
+                >
+                  Política de Privacidade
+                </Link>
               </div>
             </div>
           </div>
