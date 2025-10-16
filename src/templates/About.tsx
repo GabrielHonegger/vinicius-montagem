@@ -118,7 +118,7 @@ const About = () => (
                   <div className="bg-white/80 backdrop-blur-sm border-2 border-gray-200 hover:border-primary-500 rounded-2xl overflow-hidden transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-1">
                     <div className="relative">
                       <img
-                        src="/sobre-nos.jpg"
+                        src="/sobre-nos.jpeg"
                         alt="Vinícius Montagem - Especialista em Montagem de Móveis"
                         className="w-full h-auto"
                       />
@@ -178,7 +178,7 @@ const About = () => (
                 <div className="bg-white/80 backdrop-blur-sm border-2 border-gray-200 hover:border-primary-500 rounded-2xl overflow-hidden transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-1">
                   <div className="relative">
                     <img
-                      src="/sobre-nos.jpg"
+                      src="/sobre-nos.jpeg"
                       alt="Vinícius - Especialista em montagem de móveis residenciais e corporativos em Aracaju-SE"
                       className="w-full h-auto"
                     />

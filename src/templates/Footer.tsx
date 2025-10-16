@@ -153,6 +153,7 @@ const Footer = () => (
                 <p className="text-gray-600 text-base md:text-lg">
                   © {new Date().getFullYear()}
                   <span className="font-bold text-gray-900"> Vinícius Montagem</span>
+                  <br />CNPJ: 36.889.740/0001-78
                   <br />Aracaju SE • Todos os direitos reservados
                 </p>
               </div>
