@@ -4,6 +4,7 @@ import { Meta } from '../layout/Meta';
 import { Section } from '../layout/Section';
 import { Logo } from '../templates/Logo';
 import { AppConfig } from '../utils/AppConfig';
+import { CookieConsentUtils } from '../utils/cookieConsent';
 
 const PrivacyPolicy = () => (
   <div className="min-h-screen bg-gray-50">
@@ -232,8 +233,25 @@ const PrivacyPolicy = () => (
             <ul className="list-disc list-inside space-y-2 text-gray-700 ml-4">
               <li>Visite as <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer" className="text-primary-500 hover:underline">Configurações de Anúncios do Google</a></li>
               <li>Use extensões de navegador para bloqueio de rastreamento</li>
-              <li>Configure as preferências de cookies em nosso site (quando disponível)</li>
+              <li>Clique no botão abaixo para alterar suas preferências de cookies em nosso site</li>
             </ul>
+            
+            <div className="mt-6">
+              <button
+                onClick={() => CookieConsentUtils.revokeConsent()}
+                className="inline-flex items-center gap-2 bg-primary-500 hover:bg-primary-600 text-gray-900 px-6 py-3 rounded-lg font-bold shadow-lg shadow-primary-500/40 hover:shadow-primary-500/60 transition-all duration-300 hover:scale-105"
+              >
+                <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8 0-1.85.63-3.55 1.69-4.9l5.31 5.31c.39.39 1.02.39 1.41 0l5.31-5.31C18.37 8.45 20 10.15 20 12c0 4.41-3.59 8-8 8z"/>
+                  <circle cx="8.5" cy="8.5" r="1.5"/>
+                  <circle cx="15.5" cy="8.5" r="1.5"/>
+                  <circle cx="12" cy="12" r="1.5"/>
+                  <circle cx="8.5" cy="15.5" r="1.5"/>
+                  <circle cx="15.5" cy="15.5" r="1.5"/>
+                </svg>
+                Gerenciar Preferências de Cookies
+              </button>
+            </div>
           </section>
 
           <section>

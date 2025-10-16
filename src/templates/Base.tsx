@@ -1,3 +1,4 @@
+import { CookieConsent } from '../components/CookieConsent';
 import { WhatsAppFloat } from '../components/WhatsAppFloat';
 import { Meta } from '../layout/Meta';
 import { AppConfig } from '../utils/AppConfig';
@@ -26,6 +27,7 @@ const Base = () => (
     </div>
     <Footer />
     <WhatsAppFloat />
+    <CookieConsent />
   </div>
 );
 

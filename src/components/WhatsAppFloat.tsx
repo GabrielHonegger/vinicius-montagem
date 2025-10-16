@@ -1,6 +1,13 @@
 import Link from 'next/link';
 
+import { GTMEvents } from '../utils/gtmConsent';
+
 const WhatsAppFloat = () => {
+  const handleWhatsAppClick = () => {
+    // Rastrear clique no WhatsApp via GTM
+    GTMEvents.trackWhatsAppClick('floating_button');
+  };
+
   return (
     <div className="fixed bottom-4 right-4 z-40 sm:bottom-6 sm:right-6">
       <div className="relative flex items-center">
@@ -10,6 +17,7 @@ const WhatsAppFloat = () => {
           aria-label="WhatsApp Vinícius Montagem - Montagem de Móveis"
           target="_blank"
           rel="noopener noreferrer"
+          onClick={handleWhatsAppClick}
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
