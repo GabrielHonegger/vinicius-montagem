@@ -3,7 +3,18 @@ import Link from 'next/link';
 import { Section } from '../layout/Section';
 import { Logo } from './Logo';
 
-const Footer = () => (
+const Footer = () => {
+  const handleWhatsAppClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    e.preventDefault();
+    const url = 'https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis%20com%20Vin%C3%ADcius%20Montagem!';
+    if (typeof window !== 'undefined' && (window as any).gtag_report_conversion) {
+      (window as any).gtag_report_conversion(url);
+    } else {
+      window.location.href = url;
+    }
+  };
+
+  return (
   <footer className="relative px-2 overflow-hidden bg-white">
     {/* Animated Background - Hero Style */}
     <div className="absolute inset-0">
@@ -52,6 +63,7 @@ const Footer = () => (
                   href="https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis%20com%20Vin%C3%ADcius%20Montagem!"
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={handleWhatsAppClick}
                 >
                   <div className="inline-flex items-center gap-3 bg-primary-500 hover:bg-primary-600 text-gray-900 px-6 sm:px-8 py-3 sm:py-4 rounded-full font-black text-sm sm:text-base shadow-2xl shadow-primary-500/40 hover:shadow-primary-500/60 transition-all duration-300 hover:scale-105 cursor-pointer group">
                     <svg className="w-5 h-5 sm:w-6 sm:h-6" fill="currentColor" viewBox="0 0 24 24">
@@ -180,6 +192,7 @@ const Footer = () => (
       </Section>
     </div>
   </footer>
-);
+  );
+};
 
 export { Footer };

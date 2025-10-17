@@ -31,6 +31,27 @@ class MyDocument extends Document {
           />
           {/* End Google tag */}
           
+          {/* Google Ads Conversion Event for WhatsApp */}
+          <script
+            dangerouslySetInnerHTML={{
+              __html: `
+                function gtag_report_conversion(url) {
+                  var callback = function () {
+                    if (typeof(url) != 'undefined') {
+                      window.location = url;
+                    }
+                  };
+                  gtag('event', 'conversion', {
+                      'send_to': 'AW-17658613019/-TooCKvY_64bEJuapORB',
+                      'event_callback': callback
+                  });
+                  return false;
+                }
+              `,
+            }}
+          />
+          {/* End Google Ads Conversion Event */}
+          
           {/* Google Tag Manager */}
           <script
             dangerouslySetInnerHTML={{
