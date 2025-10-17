@@ -53,6 +53,11 @@ const Hero = () => {
           </Link>
         </li>
         <li>
+          <Link href="#faq" className="text-gray-900 hover:text-primary-500 font-semibold px-4 py-2 transition-colors duration-300 rounded-lg hover:bg-gray-50">
+            FAQ
+          </Link>
+        </li>
+        <li>
           <Link
             href="https://www.instagram.com/viniciusmoveis._/"
             target="_blank"

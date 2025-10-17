@@ -4,6 +4,7 @@ import { Meta } from '../layout/Meta';
 import { AppConfig } from '../utils/AppConfig';
 import { About } from './About';
 import { Banner } from './Banner';
+import { FAQ } from './FAQ';
 import { Footer } from './Footer';
 import { Hero } from './Hero';
 import { Projects } from './Projects';
@@ -21,6 +22,9 @@ const Base = () => (
     </div>
     <div className="section-white">
       <About />
+    </div>
+    <div className="section-white">
+      <FAQ />
     </div>
     <div className="section-white">
       <Banner />
