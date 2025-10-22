@@ -164,8 +164,7 @@ const Footer = () => {
               <div className="text-center">
                 <p className="text-gray-600 text-base md:text-lg">
                   © {new Date().getFullYear()}
-                  <span className="font-bold text-gray-900"> Vinícius Montagem</span>
-                  <br />CNPJ: 36.889.740/0001-78
+                  <span className="font-bold text-gray-900"> Vinícius Montagem</span> — registrado sob o CNPJ 36.889.740/0001-78, em nome de Marcos Vinicius dos Santos
                   <br />Aracaju SE • Todos os direitos reservados
                 </p>
               </div>

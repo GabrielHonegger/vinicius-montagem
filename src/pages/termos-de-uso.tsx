@@ -48,7 +48,7 @@ const TermsOfUse = () => (
               1. Aceitação dos Termos
             </h2>
             <p className="text-gray-700 leading-relaxed">
-              Ao acessar e usar o site da Vinícius Montagem (CNPJ: 36.889.740/0001-78), você concorda em cumprir e estar vinculado aos seguintes termos e condições de uso. Se você não concordar com qualquer parte destes termos, por favor, não utilize nosso site.
+              Ao acessar e usar o site da Vinícius Montagem — registrado sob o CNPJ 36.889.740/0001-78, em nome de Marcos Vinicius dos Santos — você concorda em cumprir e estar vinculado aos seguintes termos e condições de uso. Se você não concordar com qualquer parte destes termos, por favor, não utilize nosso site.
             </p>
           </section>
 
@@ -155,7 +155,7 @@ const TermsOfUse = () => (
             </p>
             <div className="bg-gray-50 p-6 rounded-lg space-y-2">
               <p className="text-gray-900 font-semibold">Vinícius Montagem</p>
-              <p className="text-gray-700">CNPJ: 36.889.740/0001-78</p>
+              <p className="text-gray-700">Registrado sob o CNPJ 36.889.740/0001-78, em nome de Marcos Vinicius dos Santos</p>
               <p className="text-gray-700">Telefone/WhatsApp: (79) 9927-0962</p>
               <p className="text-gray-700">Aracaju, Sergipe</p>
             </div>

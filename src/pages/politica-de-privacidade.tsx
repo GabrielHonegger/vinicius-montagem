@@ -49,7 +49,7 @@ const PrivacyPolicy = () => (
               1. Introdução
             </h2>
             <p className="text-gray-700 leading-relaxed">
-              A Vinícius Montagem (CNPJ: 36.889.740/0001-78) está comprometida em proteger a privacidade dos visitantes do nosso site. Esta Política de Privacidade descreve como coletamos, usamos, armazenamos e protegemos suas informações pessoais, em conformidade com a Lei Geral de Proteção de Dados (LGPD - Lei nº 13.709/2018) e demais legislações aplicáveis.
+              A Vinícius Montagem — registrado sob o CNPJ 36.889.740/0001-78, em nome de Marcos Vinicius dos Santos — está comprometida em proteger a privacidade dos visitantes do nosso site. Esta Política de Privacidade descreve como coletamos, usamos, armazenamos e protegemos suas informações pessoais, em conformidade com a Lei Geral de Proteção de Dados (LGPD - Lei nº 13.709/2018) e demais legislações aplicáveis.
             </p>
           </section>
 
@@ -263,7 +263,7 @@ const PrivacyPolicy = () => (
             </p>
             <div className="bg-gray-50 p-6 rounded-lg space-y-2">
               <p className="text-gray-900 font-semibold">Vinícius Montagem</p>
-              <p className="text-gray-700">CNPJ: 36.889.740/0001-78</p>
+              <p className="text-gray-700">Registrado sob o CNPJ 36.889.740/0001-78, em nome de Marcos Vinicius dos Santos</p>
               <p className="text-gray-700">Telefone/WhatsApp: (79) 9927-0962</p>
               <p className="text-gray-700">Aracaju, Sergipe</p>
             </div>
