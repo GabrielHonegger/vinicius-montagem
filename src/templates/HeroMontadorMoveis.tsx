@@ -3,10 +3,10 @@ import Link from 'next/link';
 import { NavbarTwoColumns } from '../navigation/NavbarTwoColumns';
 import { Logo } from './Logo';
 
-const HeroMontagemMoveis = () => {
+const HeroMontadorMoveis = () => {
   const handleWhatsAppClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault();
-    const url = 'https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis%20com%20Vin%C3%ADcius%20Montagem!';
+    const url = 'https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20com%20o%20montador%20de%20m%C3%B3veis%20Vin%C3%ADcius!';
     if (typeof window !== 'undefined' && (window as any).gtag_report_conversion) {
       (window as any).gtag_report_conversion(url);
     } else {
@@ -38,12 +38,12 @@ const HeroMontagemMoveis = () => {
     <div className="relative z-50">
       <NavbarTwoColumns logo={<Logo xl />}>
         <li>
-          <Link href="#servicos-montagem" className="text-gray-900 hover:text-primary-500 font-semibold px-4 py-2 transition-colors duration-300 rounded-lg hover:bg-gray-50">
+          <Link href="#servicos-montador" className="text-gray-900 hover:text-primary-500 font-semibold px-4 py-2 transition-colors duration-300 rounded-lg hover:bg-gray-50">
             Serviços
           </Link>
         </li>
         <li>
-          <Link href="#galeria-montagem" className="text-gray-900 hover:text-primary-500 font-semibold px-4 py-2 transition-colors duration-300 rounded-lg hover:bg-gray-50">
+          <Link href="#galeria-montador" className="text-gray-900 hover:text-primary-500 font-semibold px-4 py-2 transition-colors duration-300 rounded-lg hover:bg-gray-50">
             Galeria
           </Link>
         </li>
@@ -53,7 +53,7 @@ const HeroMontagemMoveis = () => {
           </Link>
         </li>
         <li>
-          <Link href="#faq-montagem" className="text-gray-900 hover:text-primary-500 font-semibold px-4 py-2 transition-colors duration-300 rounded-lg hover:bg-gray-50">
+          <Link href="#faq-montador" className="text-gray-900 hover:text-primary-500 font-semibold px-4 py-2 transition-colors duration-300 rounded-lg hover:bg-gray-50">
             FAQ
           </Link>
         </li>
@@ -74,7 +74,7 @@ const HeroMontagemMoveis = () => {
         </li>
         <li>
           <Link
-            href="https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis%20com%20Vin%C3%ADcius%20Montagem!"
+            href="https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20com%20o%20montador%20de%20m%C3%B3veis%20Vin%C3%ADcius!"
             className="bg-primary-500 hover:bg-primary-600 text-gray-900 px-5 py-2.5 rounded-lg font-bold transition-all duration-300 hover:shadow-lg hover:shadow-primary-500/30 navbar-whatsapp"
             onClick={handleWhatsAppClick}
           >
@@ -120,7 +120,7 @@ const HeroMontagemMoveis = () => {
         <div className="mb-6 space-y-2">
           
           <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-black leading-[0.85] tracking-tighter">
-            <span className="block text-white mb-2">MONTAGEM DE</span>
+            <span className="block text-white mb-2">MONTADOR DE</span>
             <span className="block text-primary-500 text-5xl sm:text-7xl md:text-8xl lg:text-9xl">MÓVEIS</span>
             <span className="block text-white mt-2">PROFISSIONAL</span>
           </h1>
@@ -133,7 +133,7 @@ const HeroMontagemMoveis = () => {
 
           <div className="pt-4">
             <p className="text-lg sm:text-xl md:text-2xl font-bold text-gray-300">
-              por <span className="text-primary-500">Vinícius Montagem</span>
+              por <span className="text-primary-500">Vinícius - Montador de Móveis</span>
             </p>
           </div>
         </div>
@@ -141,14 +141,14 @@ const HeroMontagemMoveis = () => {
         {/* Description */}
         <div className="max-w-2xl mx-auto mb-8">
           <p className="text-sm sm:text-base md:text-lg text-gray-400 leading-relaxed">
-            Especialista em <span className="text-white font-bold">montagem de móveis residenciais e corporativos</span> com <span className="text-primary-500 font-bold">25 anos de experiência</span> em Aracaju-SE
+            Seu <span className="text-white font-bold">montador de móveis profissional</span> em Aracaju-SE com <span className="text-primary-500 font-bold">25 anos de experiência</span>. Especializado em móveis residenciais e corporativos
           </p>
         </div>
 
         {/* CTA Button */}
         <div className="mb-8">
           <Link 
-            href="https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis%20com%20Vin%C3%ADcius%20Montagem!"
+            href="https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20com%20o%20montador%20de%20m%C3%B3veis%20Vin%C3%ADcius!"
             onClick={handleWhatsAppClick}
           >
             <div className="inline-flex items-center gap-3 bg-primary-500 hover:bg-primary-600 text-gray-900 px-6 sm:px-8 py-3 sm:py-4 rounded-full font-black text-sm sm:text-base md:text-lg shadow-2xl shadow-primary-500/40 hover:shadow-primary-500/60 transition-all duration-300 hover:scale-105 cursor-pointer group">
@@ -227,5 +227,5 @@ const HeroMontagemMoveis = () => {
   );
 };
 
-export { HeroMontagemMoveis };
+export { HeroMontadorMoveis };
 

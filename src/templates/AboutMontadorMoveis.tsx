@@ -2,10 +2,10 @@ import Link from 'next/link';
 
 import { Section } from '../layout/Section';
 
-const AboutMontagemMoveis = () => {
+const AboutMontadorMoveis = () => {
   const handleWhatsAppClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault();
-    const url = 'https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis%20com%20Vin%C3%ADcius%20Montagem!';
+    const url = 'https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20com%20o%20montador%20de%20m%C3%B3veis%20Vin%C3%ADcius!';
     if (typeof window !== 'undefined' && (window as any).gtag_report_conversion) {
       (window as any).gtag_report_conversion(url);
     } else {
@@ -50,7 +50,7 @@ const AboutMontagemMoveis = () => {
                     <div className="relative">
                       <img
                         src="/sobre-nos.jpeg"
-                        alt="Vinícius - Especialista em Montagem de Móveis em Aracaju"
+                        alt="Vinícius - Montador de móveis profissional em Aracaju"
                         className="w-full h-auto"
                       />
                     </div>
@@ -79,7 +79,7 @@ const AboutMontagemMoveis = () => {
               {/* Description */}
               <div className="max-w-2xl space-y-4">
                 <p className="text-sm sm:text-base md:text-lg text-gray-600 leading-relaxed">
-                  Sou <span className="text-gray-900 font-bold">Vinícius</span>, montador profissional com <span className="text-gray-900 font-bold">25 anos de experiência</span> em montagem de móveis. Especializado em móveis residenciais e corporativos, trabalho com <span className="text-gray-900 font-bold">todas as marcas</span> - planejados e modulados.
+                  Sou <span className="text-gray-900 font-bold">Vinícius</span>, montador de móveis profissional com <span className="text-gray-900 font-bold">25 anos de experiência</span> em Aracaju. Trabalho com <span className="text-gray-900 font-bold">todas as marcas</span> - móveis planejados e modulados.
                 </p>
                 <p className="text-sm sm:text-base md:text-lg text-gray-600 leading-relaxed">
                   Meu compromisso é entregar um <span className="text-gray-900 font-bold">serviço de excelência</span>, com montagem rápida, segura e profissional. Cada móvel é montado com atenção aos detalhes, garantindo <span className="text-gray-900 font-bold">perfeição no acabamento</span> e durabilidade.
@@ -92,7 +92,7 @@ const AboutMontagemMoveis = () => {
               {/* CTA Button - Hero Style */}
               <div className="mb-8">
                 <Link 
-                  href="https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis%20com%20Vin%C3%ADcius%20Montagem!"
+                  href="https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20com%20o%20montador%20de%20m%C3%B3veis%20Vin%C3%ADcius!"
                   onClick={handleWhatsAppClick}
                 >
                   <div className="inline-flex items-center gap-3 bg-primary-500 hover:bg-primary-600 text-gray-900 px-6 sm:px-8 py-3 sm:py-4 rounded-full font-black text-sm sm:text-base md:text-lg shadow-2xl shadow-primary-500/40 hover:shadow-primary-500/60 transition-all duration-300 hover:scale-105 cursor-pointer group">
@@ -116,7 +116,7 @@ const AboutMontagemMoveis = () => {
                   <div className="relative">
                     <img
                       src="/sobre-nos.jpeg"
-                      alt="Vinícius - Montador profissional de móveis em Aracaju-SE com 25 anos de experiência"
+                      alt="Vinícius - Montador de móveis profissional em Aracaju-SE com 25 anos de experiência"
                       className="w-full h-auto"
                     />
                   </div>
@@ -131,5 +131,5 @@ const AboutMontagemMoveis = () => {
   );
 };
 
-export { AboutMontagemMoveis };
+export { AboutMontadorMoveis };
 

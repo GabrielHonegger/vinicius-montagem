@@ -2,10 +2,10 @@ import Link from 'next/link';
 
 import { Section } from '../layout/Section';
 
-const BannerMontagemMoveis = () => {
+const BannerMontadorMoveis = () => {
   const handleWhatsAppClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault();
-    const url = 'https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis%20com%20Vin%C3%ADcius%20Montagem!';
+    const url = 'https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20com%20o%20montador%20de%20m%C3%B3veis%20Vin%C3%ADcius!';
     if (typeof window !== 'undefined' && (window as any).gtag_report_conversion) {
       (window as any).gtag_report_conversion(url);
     } else {
@@ -14,7 +14,7 @@ const BannerMontagemMoveis = () => {
   };
 
   return (
-  <div id="contato-montagem" className="relative overflow-hidden bg-white">
+  <div id="contato-montador" className="relative overflow-hidden bg-white">
     {/* Animated Background - Hero Style */}
     <div className="absolute inset-0">
       {/* Grid Pattern */}
@@ -41,7 +41,7 @@ const BannerMontagemMoveis = () => {
             {/* Main Title - Hero Style Typography */}
             <div className="mb-6 space-y-2">
               <h2 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-black leading-[0.85] tracking-tighter">
-                <span className="block text-gray-900 mb-2">MONTAGEM RÁPIDA</span>
+                <span className="block text-gray-900 mb-2">MONTADOR RÁPIDO</span>
                 <span className="block text-gray-900 mt-2">E PROFISSIONAL</span>
               </h2>
             </div>
@@ -49,14 +49,14 @@ const BannerMontagemMoveis = () => {
             {/* Description */}
             <div className="max-w-2xl mx-auto mb-8">
               <p className="text-sm sm:text-base md:text-lg text-gray-600 leading-relaxed">
-                <span className="text-gray-900 font-bold">25 anos montando móveis</span> em Aracaju-SE. Seu móvel montado com <span className="text-gray-900 font-bold">qualidade, segurança e rapidez</span>. Atendimento residencial e corporativo.
+                <span className="text-gray-900 font-bold">25 anos como montador de móveis</span> em Aracaju-SE. Seu montador de confiança com <span className="text-gray-900 font-bold">qualidade, segurança e rapidez</span>. Atendimento residencial e corporativo.
               </p>
             </div>
 
             {/* CTA Button - Hero Style */}
             <div className="mb-20">
               <Link 
-                href="https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis%20com%20Vin%C3%ADcius%20Montagem!"
+                href="https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20com%20o%20montador%20de%20m%C3%B3veis%20Vin%C3%ADcius!"
                 onClick={handleWhatsAppClick}
               >
                 <div className="inline-flex items-center gap-3 bg-primary-500 hover:bg-primary-600 text-gray-900 px-6 sm:px-8 py-3 sm:py-4 rounded-full font-black text-sm sm:text-base md:text-lg shadow-2xl shadow-primary-500/40 hover:shadow-primary-500/60 transition-all duration-300 hover:scale-105 cursor-pointer group">
@@ -78,5 +78,5 @@ const BannerMontagemMoveis = () => {
   );
 };
 
-export { BannerMontagemMoveis };
+export { BannerMontadorMoveis };
 

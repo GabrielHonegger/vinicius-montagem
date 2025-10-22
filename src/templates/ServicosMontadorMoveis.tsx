@@ -4,10 +4,10 @@ import React from 'react';
 
 import { Section } from '../layout/Section';
 
-const ServicosMontagemMoveis = () => {
+const ServicosMontadorMoveis = () => {
   const handleWhatsAppClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault();
-    const url = 'https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis%20com%20Vin%C3%ADcius%20Montagem!';
+    const url = 'https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20com%20o%20montador%20de%20m%C3%B3veis%20Vin%C3%ADcius!';
     if (typeof window !== 'undefined' && (window as any).gtag_report_conversion) {
       (window as any).gtag_report_conversion(url);
     } else {
@@ -15,7 +15,7 @@ const ServicosMontagemMoveis = () => {
     }
   };
 
-  // Lista de serviços focados em MONTAGEM DE MÓVEIS
+  // Lista de serviços focados em MONTADOR DE MÓVEIS
   const services = [
     {
       icon: (
@@ -25,7 +25,7 @@ const ServicosMontagemMoveis = () => {
         </svg>
       ),
       title: "Montagem de Móveis Planejados",
-      description: "Montagem completa e profissional de móveis planejados para residências e escritórios",
+      description: "Montagem profissional de móveis planejados para residências e escritórios em Aracaju",
       gradient: "from-orange-500 to-orange-600",
       image: "/servico1.webp"
     },
@@ -46,8 +46,8 @@ const ServicosMontagemMoveis = () => {
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
         </svg>
       ),
-      title: "Montagem de Móveis Residenciais",
-      description: "Montagem de móveis para todos os cômodos da sua casa: quartos, salas, cozinhas",
+      title: "Montagem Residencial",
+      description: "Montagem de móveis para todos os cômodos da sua casa: quartos, salas, cozinhas e mais",
       gradient: "from-blue-500 to-blue-600",
       image: "/servico2.jpg"
     },
@@ -57,7 +57,7 @@ const ServicosMontagemMoveis = () => {
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
         </svg>
       ),
-      title: "Montagem de Móveis Corporativos",
+      title: "Montagem Corporativa",
       description: "Montagem de móveis para escritórios, consultórios e ambientes comerciais",
       gradient: "from-green-500 to-green-600",
       image: "/servico3.jpg"
@@ -69,7 +69,7 @@ const ServicosMontagemMoveis = () => {
         </svg>
       ),
       title: "Desmontagem e Remontagem",
-      description: "Serviço especializado de desmontagem e remontagem de móveis para mudanças",
+      description: "Serviço especializado em desmontagem e remontagem de móveis para mudanças",
       gradient: "from-red-500 to-pink-500",
       image: "/servico4.jpg"
     },
@@ -79,15 +79,15 @@ const ServicosMontagemMoveis = () => {
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z"/>
         </svg>
       ),
-      title: "Conserto e Manutenção de Móveis",
-      description: "Conserto profissional de móveis danificados, ajustes e manutenção preventiva",
+      title: "Conserto e Manutenção",
+      description: "Conserto profissional de móveis, ajustes e manutenção preventiva",
       gradient: "from-yellow-500 to-yellow-600",
       image: "/servico6.jpg"
     }
   ];
 
   return (
-    <div id="servicos-montagem" className="relative min-h-screen overflow-hidden bg-white">
+    <div id="servicos-montador" className="relative min-h-screen overflow-hidden bg-white">
       {/* Animated Background - Hero Style */}
       <div className="absolute inset-0">
         {/* Grid Pattern */}
@@ -117,13 +117,13 @@ const ServicosMontagemMoveis = () => {
               <div className="mb-6 space-y-2">
                 <h2 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-black leading-[0.85] tracking-tighter">
                   <span className="block text-gray-900 mb-2">SERVIÇOS DE</span>
-                  <span className="block text-gray-900 mt-2">MONTAGEM DE MÓVEIS</span>
+                  <span className="block text-gray-900 mt-2">MONTADOR DE MÓVEIS</span>
                 </h2>
               </div>
 
               <div className="max-w-3xl mx-auto mb-8">
                 <p className="text-sm sm:text-base md:text-lg text-gray-600 leading-relaxed">
-                  Oferecemos serviços completos de montagem de móveis em Aracaju-SE com <span className="text-gray-900 font-bold">qualidade profissional</span> e <span className="text-gray-900 font-bold">rapidez na execução</span>
+                  Serviços completos de montagem em Aracaju-SE com <span className="text-gray-900 font-bold">qualidade profissional</span> e <span className="text-gray-900 font-bold">rapidez na execução</span>
                 </p>
               </div>
             </div>
@@ -171,16 +171,16 @@ const ServicosMontagemMoveis = () => {
               <div className="bg-gray-900 rounded-2xl p-8 lg:p-10 text-center">
                 <div className="space-y-4">
                   <h3 className="text-2xl font-bold text-white mb-4">
-                    Montagem de móveis rápida, segura e profissional!
+                    Serviço rápido, seguro e profissional!
                   </h3>
 
                   <p className="text-lg text-gray-300 mb-8 max-w-3xl mx-auto">
-                    Atendimento em <span className="text-primary-500 font-bold">Aracaju-SE</span> para montagem de móveis residenciais e empresariais. Solicite seu orçamento grátis e tenha seus móveis montados em poucas horas.
+                    Atendimento em <span className="text-primary-500 font-bold">Aracaju-SE</span> para serviços residenciais e empresariais. Solicite seu orçamento grátis e tenha seus móveis montados em poucas horas.
                   </p>
 
                   <div className="flex flex-col sm:flex-row gap-4 justify-center">
                     <Link 
-                      href="https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis%20com%20Vin%C3%ADcius%20Montagem!"
+                      href="https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20com%20o%20montador%20de%20m%C3%B3veis%20Vin%C3%ADcius!"
                       onClick={handleWhatsAppClick}
                     >
                       <div className="bg-primary-500 hover:bg-primary-600 text-gray-900 px-8 py-4 rounded-lg font-bold shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105">
@@ -203,5 +203,5 @@ const ServicosMontagemMoveis = () => {
   );
 };
 
-export { ServicosMontagemMoveis };
+export { ServicosMontadorMoveis };
 

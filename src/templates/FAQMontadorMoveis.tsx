@@ -3,10 +3,10 @@ import { useState } from 'react';
 
 import { Section } from '../layout/Section';
 
-const FAQMontagemMoveis = () => {
+const FAQMontadorMoveis = () => {
   const handleWhatsAppClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault();
-    const url = 'https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis%20com%20Vin%C3%ADcius%20Montagem!';
+    const url = 'https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20com%20o%20montador%20de%20m%C3%B3veis%20Vin%C3%ADcius!';
     if (typeof window !== 'undefined' && (window as any).gtag_report_conversion) {
       (window as any).gtag_report_conversion(url);
     } else {
@@ -22,49 +22,49 @@ const FAQMontagemMoveis = () => {
 
   const faqs = [
     {
-      question: "Quanto custa a montagem de móveis?",
-      answer: "O valor da montagem de móveis varia de acordo com o tipo, tamanho e complexidade dos móveis. Entre em contato pelo WhatsApp para solicitar um orçamento gratuito e personalizado."
+      question: "Quanto custa contratar um montador de móveis?",
+      answer: "O valor varia de acordo com o tipo, tamanho e complexidade dos móveis. Como montador de móveis em Aracaju, ofereço orçamentos gratuitos e personalizados. Entre em contato pelo WhatsApp."
     },
     {
-      question: "Quanto tempo demora para montar móveis?",
+      question: "Quanto tempo demora para o montador montar os móveis?",
       answer: "O tempo de montagem depende do tipo e quantidade de móveis. Geralmente, um guarda-roupa planejado leva de 4 a 8 horas. Trabalho com agilidade sem comprometer a qualidade."
     },
     {
-      question: "Você monta móveis de quais marcas?",
-      answer: "Monto móveis de todas as marcas: Madesa, Móveis Bechara, Politorno, Itatiaia, Kappesberg, Casas Bahia, Magazine Luiza, e móveis planejados de qualquer fabricante."
+      question: "O montador de móveis trabalha com quais marcas?",
+      answer: "Trabalho com todas as marcas: Madesa, Móveis Bechara, Politorno, Itatiaia, Kappesberg, Casas Bahia, Magazine Luiza, e móveis planejados de qualquer fabricante."
     },
     {
-      question: "A montagem tem garantia?",
-      answer: "Sim! Ofereço garantia no serviço de montagem. Se houver qualquer problema relacionado à montagem, retorno para ajustar sem custo adicional."
+      question: "O serviço do montador de móveis tem garantia?",
+      answer: "Sim! Ofereço garantia no serviço de montagem. Se houver qualquer problema relacionado ao trabalho realizado, retorno para ajustar sem custo adicional."
     },
     {
-      question: "Você monta móveis em apartamentos e casas?",
-      answer: "Sim, atendo residências (casas e apartamentos), escritórios, consultórios e empresas em Aracaju-SE e região metropolitana."
+      question: "O montador de móveis atende em apartamentos e casas?",
+      answer: "Sim, como montador de móveis em Aracaju-SE, atendo residências (casas e apartamentos), escritórios, consultórios e empresas na região metropolitana."
     },
     {
-      question: "Preciso fornecer as ferramentas?",
+      question: "Preciso fornecer as ferramentas para o montador?",
       answer: "Não! Levo todas as ferramentas profissionais necessárias para realizar a montagem dos seus móveis com qualidade e segurança."
     },
     {
-      question: "Você faz desmontagem e remontagem de móveis para mudança?",
-      answer: "Sim! Ofereço serviço de desmontagem e remontagem de móveis para mudanças, com cuidado para preservar as peças e garantir nova montagem perfeita."
+      question: "O montador faz desmontagem e remontagem?",
+      answer: "Sim! Ofereço serviço de desmontagem e remontagem para mudanças, com cuidado para preservar as peças e garantir nova montagem perfeita."
     },
     {
-      question: "Como funciona o orçamento?",
-      answer: "É muito simples! Entre em contato pelo WhatsApp, envie fotos ou informações dos móveis que precisa montar, e eu retorno rapidamente com um orçamento gratuito."
+      question: "Como funciona o orçamento com o montador?",
+      answer: "É muito simples! Entre em contato pelo WhatsApp, envie fotos ou informações dos móveis que precisa montar, e retorno rapidamente com um orçamento gratuito."
     },
     {
-      question: "Você monta móveis comprados pela internet?",
+      question: "O montador monta móveis comprados pela internet?",
       answer: "Sim! Monto móveis comprados em qualquer loja, seja física ou online (Amazon, Mercado Livre, Shopee, etc.). Basta ter as peças e o manual de montagem."
     },
     {
-      question: "Atende em finais de semana?",
-      answer: "Atendo de segunda a sábado, das 8h às 20h. Entre em contato para agendar o melhor horário."
+      question: "O montador atende em finais de semana?",
+      answer: "Atendo de segunda a sábado, das 8h às 20h. Entre em contato para agendar o melhor horário para você."
     }
   ];
 
   return (
-    <div id="faq-montagem" className="relative min-h-screen overflow-hidden bg-white">
+    <div id="faq-montador" className="relative min-h-screen overflow-hidden bg-white">
       {/* Animated Background */}
       <div className="absolute inset-0">
         <div className="absolute inset-0 opacity-[0.03]" style={{
@@ -94,7 +94,7 @@ const FAQMontagemMoveis = () => {
               </div>
 
               <p className="text-sm sm:text-base md:text-lg text-gray-600 leading-relaxed max-w-2xl mx-auto">
-                Tire suas dúvidas sobre montagem de móveis. Se não encontrar sua resposta, <Link href="https://api.whatsapp.com/send?phone=557999270962" className="text-primary-500 font-bold hover:underline">fale comigo pelo WhatsApp</Link>!
+                Tire suas dúvidas sobre montador de móveis. Se não encontrar sua resposta, <Link href="https://api.whatsapp.com/send?phone=557999270962" className="text-primary-500 font-bold hover:underline">fale comigo pelo WhatsApp</Link>!
               </p>
             </div>
 
@@ -142,10 +142,10 @@ const FAQMontagemMoveis = () => {
             {/* CTA */}
             <div className="text-center">
               <p className="text-gray-600 mb-6 text-lg">
-                Ainda tem dúvidas sobre montagem de móveis?
+                Ainda tem dúvidas sobre montador de móveis?
               </p>
               <Link 
-                href="https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis%20com%20Vin%C3%ADcius%20Montagem!"
+                href="https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20com%20o%20montador%20de%20m%C3%B3veis%20Vin%C3%ADcius!"
                 onClick={handleWhatsAppClick}
               >
                 <div className="inline-flex items-center gap-3 bg-primary-500 hover:bg-primary-600 text-gray-900 px-6 sm:px-8 py-3 sm:py-4 rounded-full font-black text-sm sm:text-base md:text-lg shadow-2xl shadow-primary-500/40 hover:shadow-primary-500/60 transition-all duration-300 hover:scale-105 cursor-pointer group">
@@ -166,5 +166,5 @@ const FAQMontagemMoveis = () => {
   );
 };
 
-export { FAQMontagemMoveis };
+export { FAQMontadorMoveis };
 
