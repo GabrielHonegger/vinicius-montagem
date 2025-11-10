@@ -141,7 +141,7 @@ const Hero = () => {
         {/* Description */}
         <div className="max-w-2xl mx-auto mb-8">
           <p className="text-sm sm:text-base md:text-lg text-gray-400 leading-relaxed">
-            Especialista em <span className="text-white font-bold">montagem, instalação, fabricação e marcenaria</span> com <span className="text-primary-500 font-bold">25 anos de experiência</span>
+            Especialista em <span className="text-white font-bold">montagem, desmontagem, consertos e manutenção</span> com <span className="text-primary-500 font-bold">25 anos de experiência</span>
           </p>
         </div>
 
@@ -186,11 +186,11 @@ const Hero = () => {
             <div className="relative">
               <div className="w-10 h-10 sm:w-12 sm:h-12 bg-primary-500/10 group-hover:bg-primary-500 rounded-xl flex items-center justify-center mb-2 sm:mb-3 mx-auto transition-all duration-300 group-hover:scale-110 group-hover:rotate-3">
                 <svg className="w-5 h-5 sm:w-6 sm:h-6 text-primary-500 group-hover:text-gray-900 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
                 </svg>
               </div>
-              <h3 className="font-black text-white text-xs sm:text-sm mb-1">Instalação</h3>
-              <p className="text-gray-400 text-xs leading-snug">TV, ventilador e mais</p>
+              <h3 className="font-black text-white text-xs sm:text-sm mb-1">Desmontagem</h3>
+              <p className="text-gray-400 text-xs leading-snug">Para mudanças e reformas</p>
             </div>
           </div>
 
@@ -200,11 +200,11 @@ const Hero = () => {
             <div className="relative">
               <div className="w-10 h-10 sm:w-12 sm:h-12 bg-primary-500/10 group-hover:bg-primary-500 rounded-xl flex items-center justify-center mb-2 sm:mb-3 mx-auto transition-all duration-300 group-hover:scale-110 group-hover:rotate-3">
                 <svg className="w-5 h-5 sm:w-6 sm:h-6 text-primary-500 group-hover:text-gray-900 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M14.121 14.121L19 19m-7-7l7-7m-7 7l-2.879 2.879M12 12L9.121 9.121m0 5.758a3 3 0 10-4.243 4.243 3 3 0 004.243-4.243zm0-5.758a3 3 0 10-4.243-4.243 3 3 0 004.243 4.243z"/>
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z"/>
                 </svg>
               </div>
-              <h3 className="font-black text-white text-xs sm:text-sm mb-1">Marcenaria</h3>
-              <p className="text-gray-400 text-xs leading-snug">Fabricação sob medida</p>
+              <h3 className="font-black text-white text-xs sm:text-sm mb-1">Consertos</h3>
+              <p className="text-gray-400 text-xs leading-snug">Reparos profissionais</p>
             </div>
           </div>
 
@@ -218,7 +218,7 @@ const Hero = () => {
                 </svg>
               </div>
               <h3 className="font-black text-white text-xs sm:text-sm mb-1">Manutenção</h3>
-              <p className="text-gray-400 text-xs leading-snug">Conserto e reparos</p>
+              <p className="text-gray-400 text-xs leading-snug">Preventiva e corretiva</p>
             </div>
           </div>
         </div>

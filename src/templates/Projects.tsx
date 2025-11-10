@@ -58,86 +58,9 @@ const Projects = () => {
         </svg>
       ),
       title: "Reparos e Manutenção",
-      description: "Serviços de reparos e manutenção preventiva para seus móveis",
+      description: "Serviços de reparos e manutenção preventiva e corretiva para seus móveis",
       gradient: "from-green-500 to-green-600",
       image: "/servico4.jpg"
-    },
-    {
-      icon: (
-        <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
-        </svg>
-      ),
-      title: "Móveis Modulados",
-      description: "Especialização em montagem de móveis modulados de todas as marcas",
-      gradient: "from-purple-500 to-purple-600",
-      image: "/servico5.jpg"
-    },
-    {
-      icon: (
-        <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
-        </svg>
-      ),
-      title: "Fabricação de Móveis",
-      description: "Fabricação sob medida de móveis personalizados para seu ambiente",
-      gradient: "from-yellow-500 to-yellow-600",
-      image: "/servico6.jpg"
-    },
-    {
-      icon: (
-        <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14.121 14.121L19 19m-7-7l7-7m-7 7l-2.879 2.879M12 12L9.121 9.121m0 5.758a3 3 0 10-4.243 4.243 3 3 0 004.243-4.243zm0-5.758a3 3 0 10-4.243-4.243 3 3 0 004.243 4.243z"/>
-        </svg>
-      ),
-      title: "Serviço de Marceneiro",
-      description: "Trabalhos especializados de marcenaria para projetos sob medida",
-      gradient: "from-indigo-500 to-indigo-600",
-      image: "/servico7.webp"
-    },
-    {
-      icon: (
-        <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
-        </svg>
-      ),
-      title: "Instalação de TV",
-      description: "Instalação profissional de TV na parede com suportes fixos ou articulados",
-      gradient: "from-pink-500 to-pink-600",
-      image: "/servico8.jpg"
-    },
-    {
-      icon: (
-        <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/>
-        </svg>
-      ),
-      title: "Instalação de Ventilador de Teto",
-      description: "Instalação segura e eficiente de ventiladores de teto",
-      gradient: "from-cyan-500 to-cyan-600",
-      image: "/servico11.webp"
-    },
-    {
-      icon: (
-        <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
-        </svg>
-      ),
-      title: "Instalação de Fechadura Elétrica",
-      description: "Instalação de fechaduras elétricas e sistemas de segurança",
-      gradient: "from-teal-500 to-teal-600",
-      image: "/servico9.jpg"
-    },
-    {
-      icon: (
-        <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z"/>
-        </svg>
-      ),
-      title: "Instalação de Chuveiro Elétrico",
-      description: "Instalação e manutenção de chuveiros elétricos com segurança",
-      gradient: "from-orange-500 to-red-500",
-      image: "/servico10.webp"
     }
   ];
 
@@ -178,7 +101,7 @@ const Projects = () => {
             </div>
 
             {/* Services Grid - Hero Style */}
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 mb-20 max-w-7xl mx-auto">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 mb-20 max-w-7xl mx-auto">
               {services.map((service, index) => (
                 <div
                   key={index}

@@ -79,10 +79,10 @@ const About = () => {
               {/* Description */}
               <div className="max-w-2xl space-y-4">
                 <p className="text-sm sm:text-base md:text-lg text-gray-600 leading-relaxed">
-                  Atuo há <span className="text-gray-900 font-bold">25 anos</span> oferecendo serviços completos de <span className="text-gray-900 font-bold">montagem, instalação, fabricação e marcenaria</span>. Minha maior satisfação é solucionar as necessidades dos meus clientes com agilidade e qualidade.
+                  Atuo há <span className="text-gray-900 font-bold">25 anos</span> oferecendo serviços completos de <span className="text-gray-900 font-bold">montagem, desmontagem, consertos e manutenção</span>. Minha maior satisfação é solucionar as necessidades dos meus clientes com agilidade e qualidade.
                 </p>
                 <p className="text-sm sm:text-base md:text-lg text-gray-600 leading-relaxed">
-                  Seja na montagem de móveis, fabricação sob medida, instalações elétricas (TV, ventiladores, fechaduras, chuveiros) ou conserto e reparos, minha prioridade é sempre oferecer um <span className="text-gray-900 font-bold">trabalho impecável</span>, de maneira descomplicada.
+                  Seja na montagem de móveis, desmontagem para mudanças, consertos ou manutenção preventiva e corretiva, minha prioridade é sempre oferecer um <span className="text-gray-900 font-bold">trabalho impecável</span>, de maneira descomplicada.
                 </p>
               </div>
 

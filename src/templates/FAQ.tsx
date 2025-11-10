@@ -31,7 +31,7 @@ const FAQ = () => {
                 <span className="block text-gray-900 mt-2">FREQUENTES</span>
               </h2>
               <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-                Respostas para as dúvidas mais comuns sobre montagem, instalação, fabricação, marcenaria e reparos
+                Respostas para as dúvidas mais comuns sobre montagem, desmontagem, consertos e manutenção de móveis
               </p>
             </div>
 
@@ -48,14 +48,9 @@ const FAQ = () => {
                   <p>Oferecemos serviços completos em Aracaju-SE, incluindo:</p>
                   <ul className="mt-3 ml-4 space-y-2">
                     <li>• <strong>Montagem de móveis</strong> residenciais planejados e modulados</li>
-                    <li>• <strong>Desmontagem e remontagem</strong> para mudanças</li>
+                    <li>• <strong>Desmontagem e remontagem</strong> para mudanças e reformas</li>
                     <li>• <strong>Conserto e reparos</strong> de móveis danificados</li>
-                    <li>• <strong>Fabricação de móveis</strong> sob medida</li>
-                    <li>• <strong>Serviços de marcenaria</strong> personalizados</li>
-                    <li>• <strong>Instalação de TV</strong> na parede</li>
-                    <li>• <strong>Instalação de ventilador de teto</strong></li>
-                    <li>• <strong>Instalação de fechadura elétrica</strong></li>
-                    <li>• <strong>Instalação de chuveiro elétrico</strong></li>
+                    <li>• <strong>Manutenção preventiva e corretiva</strong> de móveis</li>
                   </ul>
                 </div>
               </details>
@@ -86,13 +81,13 @@ const FAQ = () => {
 
               <details className="bg-white rounded-xl border border-gray-200 p-6 group">
                 <summary className="font-semibold sm:text-lg text-base text-gray-900 cursor-pointer list-none flex items-center justify-between">
-                  Você trabalha com móveis planejados, fabricação e instalações elétricas?
+                  Você trabalha com móveis planejados e modulados?
                   <svg className="w-5 h-5 text-gray-500 group-open:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
                   </svg>
                 </summary>
                 <div className="mt-4 text-gray-700 leading-relaxed">
-                  <p>Sim! Além de trabalhar com <strong>móveis planejados e modulados</strong>, também ofereço serviços de <strong>fabricação de móveis sob medida</strong>, <strong>marcenaria personalizada</strong>, e <strong>instalações elétricas</strong> como TV na parede, ventiladores de teto, fechaduras elétricas e chuveiros. Tenho experiência completa para atender todas as necessidades do seu ambiente.</p>
+                  <p>Sim! Trabalho com <strong>montagem de móveis planejados e modulados</strong> de todas as marcas, além de realizar <strong>desmontagem para mudanças</strong>, <strong>consertos e reparos</strong> de móveis danificados, e <strong>manutenção preventiva e corretiva</strong>. Tenho 25 anos de experiência para garantir um serviço de qualidade.</p>
                 </div>
               </details>
 

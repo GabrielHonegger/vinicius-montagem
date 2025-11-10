@@ -48,12 +48,12 @@ const Footer = () => {
               <div className="space-y-6">
                 <p className="text-gray-900 text-lg md:text-xl leading-relaxed max-w-lg">
                   <span className="font-bold text-gray-900">Vinícius Montagem</span> em Aracaju SE.
-                  <br /><span className="font-bold text-gray-900">Especializado em montagem, instalação, fabricação e marcenaria</span> com 25 anos de experiência.
+                  <br /><span className="font-bold text-gray-900">Especializado em montagem, desmontagem, consertos e manutenção de móveis</span> com 25 anos de experiência.
                 </p>
 
                 <p className="text-gray-700 text-base md:text-lg leading-relaxed max-w-lg">
                   Atendimento em:
-                  <span className="font-bold text-gray-900"> Aracaju e região</span>. Oferecemos serviços completos incluindo instalação de TV, ventilador, fechaduras elétricas, chuveiros e muito mais.
+                  <span className="font-bold text-gray-900"> Aracaju e região</span>. Oferecemos serviços completos de montagem e desmontagem de móveis residenciais e comerciais.
                 </p>
               </div>
 
