@@ -448,7 +448,107 @@ const ProjectsGallery = () => (
               <div className="pointer-events-none absolute inset-0 border-2 border-transparent group-hover:border-primary-500/30 transition-all duration-300 rounded-2xl" />
             </div>
 
-           
+            {/* Project 40 */}
+            <div className="group relative bg-white/80 backdrop-blur-sm border-2 border-gray-200 rounded-2xl overflow-hidden shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+              <div className="aspect-square relative overflow-hidden">
+                {/* Project Image */}
+                <img
+                  src="/project40.jpeg"
+                  alt="Projeto de montagem de móveis - Serviço realizado em Aracaju-SE"
+                  className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent"></div>
+              </div>
+
+              {/* Hover Effects - Hero Style */}
+              <div className="absolute inset-0 bg-primary-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="pointer-events-none absolute inset-0 border-2 border-transparent group-hover:border-primary-500/30 transition-all duration-300 rounded-2xl" />
+            </div>
+
+            {/* Project 41 */}
+            <div className="group relative bg-white/80 backdrop-blur-sm border-2 border-gray-200 rounded-2xl overflow-hidden shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+              <div className="aspect-square relative overflow-hidden">
+                {/* Project Image */}
+                <img
+                  src="/project41.jpeg"
+                  alt="Projeto de montagem de móveis - Serviço realizado em Aracaju-SE"
+                  className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent"></div>
+              </div>
+
+              {/* Hover Effects - Hero Style */}
+              <div className="absolute inset-0 bg-primary-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="pointer-events-none absolute inset-0 border-2 border-transparent group-hover:border-primary-500/30 transition-all duration-300 rounded-2xl" />
+            </div>
+
+            {/* Project 42 */}
+            <div className="group relative bg-white/80 backdrop-blur-sm border-2 border-gray-200 rounded-2xl overflow-hidden shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+              <div className="aspect-square relative overflow-hidden">
+                {/* Project Image */}
+                <img
+                  src="/project42.jpeg"
+                  alt="Projeto de montagem de móveis - Serviço realizado em Aracaju-SE"
+                  className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent"></div>
+              </div>
+
+              {/* Hover Effects - Hero Style */}
+              <div className="absolute inset-0 bg-primary-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="pointer-events-none absolute inset-0 border-2 border-transparent group-hover:border-primary-500/30 transition-all duration-300 rounded-2xl" />
+            </div>
+
+            {/* Project 43 */}
+            <div className="group relative bg-white/80 backdrop-blur-sm border-2 border-gray-200 rounded-2xl overflow-hidden shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+              <div className="aspect-square relative overflow-hidden">
+                {/* Project Image */}
+                <img
+                  src="/project43.jpeg"
+                  alt="Projeto de montagem de móveis - Serviço realizado em Aracaju-SE"
+                  className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent"></div>
+              </div>
+
+              {/* Hover Effects - Hero Style */}
+              <div className="absolute inset-0 bg-primary-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="pointer-events-none absolute inset-0 border-2 border-transparent group-hover:border-primary-500/30 transition-all duration-300 rounded-2xl" />
+            </div>
+
+            {/* Project 44 */}
+            <div className="group relative bg-white/80 backdrop-blur-sm border-2 border-gray-200 rounded-2xl overflow-hidden shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+              <div className="aspect-square relative overflow-hidden">
+                {/* Project Image */}
+                <img
+                  src="/project44.jpeg"
+                  alt="Projeto de montagem de móveis - Serviço realizado em Aracaju-SE"
+                  className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent"></div>
+              </div>
+
+              {/* Hover Effects - Hero Style */}
+              <div className="absolute inset-0 bg-primary-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="pointer-events-none absolute inset-0 border-2 border-transparent group-hover:border-primary-500/30 transition-all duration-300 rounded-2xl" />
+            </div>
+
+            {/* Project 45 */}
+            <div className="group relative bg-white/80 backdrop-blur-sm border-2 border-gray-200 rounded-2xl overflow-hidden shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+              <div className="aspect-square relative overflow-hidden">
+                {/* Project Image */}
+                <img
+                  src="/project45.jpeg"
+                  alt="Projeto de montagem de móveis - Serviço realizado em Aracaju-SE"
+                  className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent"></div>
+              </div>
+
+              {/* Hover Effects - Hero Style */}
+              <div className="absolute inset-0 bg-primary-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="pointer-events-none absolute inset-0 border-2 border-transparent group-hover:border-primary-500/30 transition-all duration-300 rounded-2xl" />
+            </div>
 
           </div>
         </div>
