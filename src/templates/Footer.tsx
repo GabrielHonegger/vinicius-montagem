@@ -1,5 +1,6 @@
 import Link from 'next/link';
 
+import { AgencyCredit } from '../components/AgencyCredit';
 import { Section } from '../layout/Section';
 import { Logo } from './Logo';
 
@@ -185,6 +186,9 @@ const Footer = () => {
                   Política de Privacidade
                 </Link>
               </div>
+
+              {/* Agency Credit */}
+              <AgencyCredit />
             </div>
           </div>
         </div>
