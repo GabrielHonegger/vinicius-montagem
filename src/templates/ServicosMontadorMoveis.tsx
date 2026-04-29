@@ -7,7 +7,7 @@ import { Section } from '../layout/Section';
 const ServicosMontadorMoveis = () => {
   const handleWhatsAppClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault();
-    const url = 'https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20com%20o%20montador%20de%20m%C3%B3veis%20Vin%C3%ADcius!';
+    const url = 'https://api.whatsapp.com/send?phone=557998518735&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20com%20o%20montador%20de%20m%C3%B3veis%20Vin%C3%ADcius!';
     if (typeof window !== 'undefined' && (window as any).gtag_report_conversion) {
       (window as any).gtag_report_conversion(url);
     } else {
@@ -24,43 +24,10 @@ const ServicosMontadorMoveis = () => {
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
         </svg>
       ),
-      title: "Montagem de Móveis Planejados",
-      description: "Montagem profissional de móveis planejados para residências e escritórios em Aracaju",
+      title: "Montagem de Móveis",
+      description: "Montagem completa de móveis planejados e modulados para residências e escritórios",
       gradient: "from-orange-500 to-orange-600",
       image: "/servico1.webp"
-    },
-    {
-      icon: (
-        <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
-        </svg>
-      ),
-      title: "Montagem de Móveis Modulados",
-      description: "Especialização em montagem de móveis modulados de todas as marcas e modelos",
-      gradient: "from-purple-500 to-purple-600",
-      image: "/servico5.jpg"
-    },
-    {
-      icon: (
-        <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
-        </svg>
-      ),
-      title: "Montagem Residencial",
-      description: "Montagem de móveis para todos os cômodos da sua casa: quartos, salas, cozinhas e mais",
-      gradient: "from-blue-500 to-blue-600",
-      image: "/servico2.jpg"
-    },
-    {
-      icon: (
-        <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
-        </svg>
-      ),
-      title: "Montagem Corporativa",
-      description: "Montagem de móveis para escritórios, consultórios e ambientes comerciais",
-      gradient: "from-green-500 to-green-600",
-      image: "/servico3.jpg"
     },
     {
       icon: (
@@ -68,10 +35,10 @@ const ServicosMontadorMoveis = () => {
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
         </svg>
       ),
-      title: "Desmontagem e Remontagem",
-      description: "Serviço especializado em desmontagem e remontagem de móveis para mudanças",
+      title: "Desmontagem de Móveis",
+      description: "Serviço especializado de desmontagem de móveis para mudanças e reformas",
       gradient: "from-red-500 to-pink-500",
-      image: "/servico4.jpg"
+      image: "/servico2.jpg"
     },
     {
       icon: (
@@ -79,10 +46,21 @@ const ServicosMontadorMoveis = () => {
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z"/>
         </svg>
       ),
-      title: "Conserto e Manutenção",
-      description: "Conserto profissional de móveis, ajustes e manutenção preventiva",
-      gradient: "from-yellow-500 to-yellow-600",
-      image: "/servico6.jpg"
+      title: "Conserto de Móveis",
+      description: "Reparo e conserto de móveis danificados com qualidade profissional",
+      gradient: "from-blue-500 to-blue-600",
+      image: "/servico3.jpg"
+    },
+    {
+      icon: (
+        <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/>
+        </svg>
+      ),
+      title: "Reparos e Manutenção",
+      description: "Serviços de reparos e manutenção preventiva e corretiva para seus móveis",
+      gradient: "from-green-500 to-green-600",
+      image: "/servico4.jpg"
     }
   ];
 
@@ -129,7 +107,7 @@ const ServicosMontadorMoveis = () => {
             </div>
 
             {/* Services Grid - Hero Style */}
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 mb-20 max-w-7xl mx-auto">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 mb-20 max-w-7xl mx-auto">
               {services.map((service, index) => (
                 <div
                   key={index}
@@ -180,7 +158,7 @@ const ServicosMontadorMoveis = () => {
 
                   <div className="flex flex-col sm:flex-row gap-4 justify-center">
                     <Link 
-                      href="https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20com%20o%20montador%20de%20m%C3%B3veis%20Vin%C3%ADcius!"
+                      href="https://api.whatsapp.com/send?phone=557998518735&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20com%20o%20montador%20de%20m%C3%B3veis%20Vin%C3%ADcius!"
                       onClick={handleWhatsAppClick}
                     >
                       <div className="bg-primary-500 hover:bg-primary-600 text-gray-900 px-8 py-4 rounded-lg font-bold shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105">
