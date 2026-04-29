@@ -5,7 +5,7 @@ import { Section } from '../layout/Section';
 const About = () => {
   const handleWhatsAppClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault();
-    const url = 'https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis%20com%20Vin%C3%ADcius%20Montagem!';
+    const url = 'https://api.whatsapp.com/send?phone=557998518735&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis%20com%20Vin%C3%ADcius%20Montagem!';
     if (typeof window !== 'undefined' && (window as any).gtag_report_conversion) {
       (window as any).gtag_report_conversion(url);
     } else {
@@ -43,17 +43,21 @@ const About = () => {
             <div className="text-center lg:text-left space-y-8 lg:space-y-10 order-2 lg:order-1">
 
               {/* Mobile Image - Shows only on mobile - Hero Style */}
-              <div className="lg:hidden block mb-8">
-                <div className="relative">
-                  {/* Simple Photo Card - Hero Style */}
-                  <div className="bg-white/80 backdrop-blur-sm border-2 border-gray-200 hover:border-primary-500 rounded-2xl overflow-hidden transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-1">
-                    <div className="relative">
-                      <img
-                        src="/sobre-nos.jpeg"
-                        alt="Vinícius Montagem - Especialista em Montagem de Móveis"
-                        className="w-full h-auto"
-                      />
-                    </div>
+              <div className="lg:hidden block mb-8 px-2">
+                <div className="grid grid-cols-2 gap-4">
+                  <div className="mt-8 bg-white/80 backdrop-blur-sm border-2 border-gray-200 hover:border-primary-500 rounded-2xl overflow-hidden transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-1">
+                    <img
+                      src="/sobre-nos.jpeg"
+                      alt="Vinícius Montagem - Especialista em Montagem de Móveis"
+                      className="w-full h-full object-cover aspect-[4/5]"
+                    />
+                  </div>
+                  <div className="mb-8 bg-white/80 backdrop-blur-sm border-2 border-gray-200 hover:border-primary-500 rounded-2xl overflow-hidden transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-1">
+                    <img
+                      src="/sobre-nos2.jpeg"
+                      alt="Equipe Vinícius Montagem"
+                      className="w-full h-full object-cover aspect-[4/5]"
+                    />
                   </div>
                 </div>
               </div>
@@ -62,7 +66,7 @@ const About = () => {
               <div className="mb-6 space-y-2">
                 <h2 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-black leading-[0.85] tracking-tighter">
                   <span className="block text-gray-900 mb-2">SOBRE</span>
-                  <span className="block text-gray-900 mt-2">VINÍCIUS</span>
+                  <span className="block text-gray-900 mt-2">NÓS</span>
                 </h2>
               </div>
 
@@ -79,17 +83,17 @@ const About = () => {
               {/* Description */}
               <div className="max-w-2xl space-y-4">
                 <p className="text-sm sm:text-base md:text-lg text-gray-600 leading-relaxed">
-                  Atuo há <span className="text-gray-900 font-bold">25 anos</span> oferecendo serviços completos de <span className="text-gray-900 font-bold">montagem, desmontagem, consertos e manutenção</span>. Minha maior satisfação é solucionar as necessidades dos meus clientes com agilidade e qualidade.
+                  Somos <span className="text-gray-900 font-bold">Vinícius e Wellington</span>, irmãos e parceiros de profissão. Atuamos há <span className="text-gray-900 font-bold">25 anos</span> oferecendo serviços completos de <span className="text-gray-900 font-bold">montagem, desmontagem, consertos e manutenção</span>. Nossa maior satisfação é solucionar as necessidades dos nossos clientes com agilidade e qualidade.
                 </p>
                 <p className="text-sm sm:text-base md:text-lg text-gray-600 leading-relaxed">
-                  Seja na montagem de móveis, desmontagem para mudanças, consertos ou manutenção preventiva e corretiva, minha prioridade é sempre oferecer um <span className="text-gray-900 font-bold">trabalho impecável</span>, de maneira descomplicada.
+                  Seja na montagem de móveis, desmontagem para mudanças, consertos ou manutenção preventiva e corretiva, nossa prioridade é sempre oferecer um <span className="text-gray-900 font-bold">trabalho impecável em equipe</span>, de maneira descomplicada e eficiente.
                 </p>
               </div>
 
               {/* CTA Button - Hero Style */}
               <div className="mb-8">
                 <Link 
-                  href="https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis%20com%20Vin%C3%ADcius%20Montagem!"
+                  href="https://api.whatsapp.com/send?phone=557998518735&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis%20com%20Vin%C3%ADcius%20Montagem!"
                   onClick={handleWhatsAppClick}
                 >
                   <div className="inline-flex items-center gap-3 bg-primary-500 hover:bg-primary-600 text-gray-900 px-6 sm:px-8 py-3 sm:py-4 rounded-full font-black text-sm sm:text-base md:text-lg shadow-2xl shadow-primary-500/40 hover:shadow-primary-500/60 transition-all duration-300 hover:scale-105 cursor-pointer group">
@@ -106,15 +110,23 @@ const About = () => {
             </div>
 
             {/* Right Column - Photo - Hero Style */}
-            <div className="relative hidden lg:block order-1 lg:order-2">
-              <div className="relative">
-                {/* Photo Card - Hero Style */}
-                <div className="bg-white/80 backdrop-blur-sm border-2 border-gray-200 hover:border-primary-500 rounded-2xl overflow-hidden transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-1">
-                  <div className="relative">
+            <div className="relative hidden lg:block order-1 lg:order-2 pl-4">
+              <div className="grid grid-cols-2 gap-6 items-center">
+                <div className="space-y-6 mt-16">
+                  <div className="bg-white/80 backdrop-blur-sm border-2 border-gray-200 hover:border-primary-500 rounded-2xl overflow-hidden transition-all duration-300 shadow-xl hover:shadow-2xl hover:-translate-y-2 group">
                     <img
                       src="/sobre-nos.jpeg"
                       alt="Vinícius - Especialista em montagem de móveis residenciais e corporativos em Aracaju-SE"
-                      className="w-full h-auto"
+                      className="w-full h-full object-cover aspect-[3/4] transition-transform duration-700 group-hover:scale-105"
+                    />
+                  </div>
+                </div>
+                <div className="space-y-6 mb-16">
+                  <div className="bg-white/80 backdrop-blur-sm border-2 border-gray-200 hover:border-primary-500 rounded-2xl overflow-hidden transition-all duration-300 shadow-xl hover:shadow-2xl hover:-translate-y-2 group">
+                    <img
+                      src="/sobre-nos2.jpeg"
+                      alt="Equipe Vinícius Montagem - Profissional e Montador"
+                      className="w-full h-full object-cover aspect-[3/4] transition-transform duration-700 group-hover:scale-105"
                     />
                   </div>
                 </div>
