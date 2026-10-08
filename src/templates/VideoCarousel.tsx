@@ -6,6 +6,7 @@ import { Section } from '../layout/Section';
 interface VideoItem {
   id: string;
   src: string;
+  poster: string;
   title: string;
   subtitle: string;
 }
@@ -14,24 +15,28 @@ const videosData: VideoItem[] = [
   {
     id: '1',
     src: '/videos/video-1.mp4',
+    poster: '/videos/poster-1.jpg',
     title: 'Montagem de Guarda-Roupa e Modulados',
     subtitle: 'Precisão e alinhamento impecável em cada detalhe',
   },
   {
     id: '2',
     src: '/videos/video-2.mp4',
+    poster: '/videos/poster-2.jpg',
     title: 'Montagem de Rack',
     subtitle: 'Fixação segura, alinhamento perfeito e excelente acabamento',
   },
   {
     id: '3',
     src: '/videos/video-3.mp4',
+    poster: '/videos/poster-3.jpg',
     title: 'Montagem de Móveis de Cozinha',
     subtitle: 'Bancada inferior e armário superior instalados com precisão',
   },
   {
     id: '4',
     src: '/videos/video-4.mp4',
+    poster: '/videos/poster-4.jpg',
     title: 'Montagem de Guarda-Roupa',
     subtitle: 'Estrutura reforçada, portas alinhadas e pronto para uso',
   },
@@ -160,9 +165,10 @@ const VideoCarousel = () => {
                   <div className="relative aspect-[9/16] w-full bg-black overflow-hidden">
                     <video
                       id={`video-el-${item.id}`}
-                      src={item.src}
-                      playsInline
+                      src={`${item.src}#t=0.001`}
+                      poster={item.poster}
                       preload="metadata"
+                      playsInline
                       controls
                       onPlay={() => setPlayingVideoId(item.id)}
                       onPause={() => setPlayingVideoId((prev) => (prev === item.id ? null : prev))}
