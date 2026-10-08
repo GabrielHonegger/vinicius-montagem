@@ -9,6 +9,7 @@ import { Footer } from './Footer';
 import { Hero } from './Hero';
 import { Projects } from './Projects';
 import { ProjectsGallery } from './ProjectsGallery';
+import { VideoCarousel } from './VideoCarousel';
 
 const Base = () => (
   <div className="text-gray-700 antialiased">
@@ -20,6 +21,7 @@ const Base = () => (
     <div className="section-white">
       <ProjectsGallery />
     </div>
+    <VideoCarousel />
     <div className="section-white">
       <About />
     </div>

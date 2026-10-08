@@ -7,7 +7,7 @@ import { Logo } from './Logo';
 const Footer = () => {
   const handleWhatsAppClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault();
-    const url = 'https://api.whatsapp.com/send?phone=557998518735&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis%20com%20Vin%C3%ADcius%20Montagem!';
+    const url = 'https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis%20com%20Vin%C3%ADcius%20Montagem!';
     if (typeof window !== 'undefined' && (window as any).gtag_report_conversion) {
       (window as any).gtag_report_conversion(url);
     } else {
@@ -61,7 +61,7 @@ const Footer = () => {
               {/* WhatsApp Button - Hero Style */}
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link
-                  href="https://api.whatsapp.com/send?phone=557998518735&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis%20com%20Vin%C3%ADcius%20Montagem!"
+                  href="https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis%20com%20Vin%C3%ADcius%20Montagem!"
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={handleWhatsAppClick}
@@ -88,6 +88,7 @@ const Footer = () => {
                 {[
                   { href: "#projetos", label: "Serviços" },
                   { href: "#projetos-gallery", label: "Galeria" },
+                  { href: "#videos-servicos", label: "Vídeos" },
                   { href: "#sobre", label: "Sobre" },
                   { href: "#contato", label: "Contato" }
                 ].map((link) => (

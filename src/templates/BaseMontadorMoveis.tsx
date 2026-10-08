@@ -8,6 +8,7 @@ import { Footer } from './Footer';
 import { HeroMontadorMoveis } from './HeroMontadorMoveis';
 import { ProjectsGallery } from './ProjectsGallery';
 import { ServicosMontadorMoveis } from './ServicosMontadorMoveis';
+import { VideoCarousel } from './VideoCarousel';
 
 const BaseMontadorMoveis = () => (
   <div className="text-gray-700 antialiased">
@@ -22,6 +23,7 @@ const BaseMontadorMoveis = () => (
     <div className="section-white" id="galeria-montador">
       <ProjectsGallery />
     </div>
+    <VideoCarousel />
     <div className="section-white">
       <AboutMontadorMoveis />
     </div>

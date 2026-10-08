@@ -48,6 +48,11 @@ const HeroMontadorMoveis = () => {
           </Link>
         </li>
         <li>
+          <Link href="#videos-servicos" className="text-gray-900 hover:text-primary-500 font-semibold px-4 py-2 transition-colors duration-300 rounded-lg hover:bg-gray-50">
+            Vídeos
+          </Link>
+        </li>
+        <li>
           <Link href="#sobre-montador" className="text-gray-900 hover:text-primary-500 font-semibold px-4 py-2 transition-colors duration-300 rounded-lg hover:bg-gray-50">
             Sobre
           </Link>
