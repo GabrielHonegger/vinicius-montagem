@@ -1,8 +1,8 @@
 import Link from 'next/link';
-import { getWhatsAppUrl } from '../utils/whatsapp';
 import { useState } from 'react';
 
 import { Section } from '../layout/Section';
+import { getWhatsAppUrl } from '../utils/whatsapp';
 
 const FAQMontadorMoveis = () => {
   const handleWhatsAppClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
