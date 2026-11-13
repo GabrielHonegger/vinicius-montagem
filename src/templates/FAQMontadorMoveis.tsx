@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { getWhatsAppUrl } from '../utils/whatsapp';
 import { useState } from 'react';
 
 import { Section } from '../layout/Section';
@@ -6,7 +7,7 @@ import { Section } from '../layout/Section';
 const FAQMontadorMoveis = () => {
   const handleWhatsAppClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault();
-    const url = 'https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20com%20o%20montador%20de%20m%C3%B3veis%20Vin%C3%ADcius!';
+    const url = getWhatsAppUrl();
     if (typeof window !== 'undefined' && (window as any).gtag_report_conversion) {
       (window as any).gtag_report_conversion(url);
     } else {
@@ -94,7 +95,7 @@ const FAQMontadorMoveis = () => {
               </div>
 
               <p className="text-sm sm:text-base md:text-lg text-gray-600 leading-relaxed max-w-2xl mx-auto">
-                Tire suas dúvidas sobre montador de móveis. Se não encontrar sua resposta, <Link href="https://api.whatsapp.com/send?phone=557999270962" className="text-primary-500 font-bold hover:underline">fale comigo pelo WhatsApp</Link>!
+                Tire suas dúvidas sobre montador de móveis. Se não encontrar sua resposta, <Link href={getWhatsAppUrl()} className="text-primary-500 font-bold hover:underline">fale comigo pelo WhatsApp</Link>!
               </p>
             </div>
 
@@ -145,7 +146,7 @@ const FAQMontadorMoveis = () => {
                 Ainda tem dúvidas sobre montador de móveis?
               </p>
               <Link 
-                href="https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20com%20o%20montador%20de%20m%C3%B3veis%20Vin%C3%ADcius!"
+                href={getWhatsAppUrl()}
                 onClick={handleWhatsAppClick}
               >
                 <div className="inline-flex items-center gap-3 bg-primary-500 hover:bg-primary-600 text-gray-900 px-6 sm:px-8 py-3 sm:py-4 rounded-full font-black text-sm sm:text-base md:text-lg shadow-2xl shadow-primary-500/40 hover:shadow-primary-500/60 transition-all duration-300 hover:scale-105 cursor-pointer group">

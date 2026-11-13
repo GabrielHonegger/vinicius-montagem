@@ -1,12 +1,13 @@
 import Link from 'next/link';
 
 import { NavbarTwoColumns } from '../navigation/NavbarTwoColumns';
+import { getWhatsAppUrl } from '../utils/whatsapp';
 import { Logo } from './Logo';
 
 const HeroMontadorMoveis = () => {
   const handleWhatsAppClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault();
-    const url = 'https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20com%20o%20montador%20de%20m%C3%B3veis%20Vin%C3%ADcius!';
+    const url = getWhatsAppUrl();
     if (typeof window !== 'undefined' && (window as any).gtag_report_conversion) {
       (window as any).gtag_report_conversion(url);
     } else {
@@ -79,7 +80,7 @@ const HeroMontadorMoveis = () => {
         </li>
         <li>
           <Link
-            href="https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20com%20o%20montador%20de%20m%C3%B3veis%20Vin%C3%ADcius!"
+            href={getWhatsAppUrl()}
             className="bg-primary-500 hover:bg-primary-600 text-gray-900 px-5 py-2.5 rounded-lg font-bold transition-all duration-300 hover:shadow-lg hover:shadow-primary-500/30 navbar-whatsapp"
             onClick={handleWhatsAppClick}
           >
@@ -153,7 +154,7 @@ const HeroMontadorMoveis = () => {
         {/* CTA Button */}
         <div className="mb-8">
           <Link 
-            href="https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20com%20o%20montador%20de%20m%C3%B3veis%20Vin%C3%ADcius!"
+            href={getWhatsAppUrl()}
             onClick={handleWhatsAppClick}
           >
             <div className="inline-flex items-center gap-3 bg-primary-500 hover:bg-primary-600 text-gray-900 px-6 sm:px-8 py-3 sm:py-4 rounded-full font-black text-sm sm:text-base md:text-lg shadow-2xl shadow-primary-500/40 hover:shadow-primary-500/60 transition-all duration-300 hover:scale-105 cursor-pointer group">

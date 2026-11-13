@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
+import { getWhatsAppUrl } from '../utils/whatsapp';
 import React from 'react';
 
 import { Section } from '../layout/Section';
@@ -7,7 +8,7 @@ import { Section } from '../layout/Section';
 const ServicosMontadorMoveis = () => {
   const handleWhatsAppClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault();
-    const url = 'https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20com%20o%20montador%20de%20m%C3%B3veis%20Vin%C3%ADcius!';
+    const url = getWhatsAppUrl();
     if (typeof window !== 'undefined' && (window as any).gtag_report_conversion) {
       (window as any).gtag_report_conversion(url);
     } else {
@@ -158,7 +159,7 @@ const ServicosMontadorMoveis = () => {
 
                   <div className="flex flex-col sm:flex-row gap-4 justify-center">
                     <Link 
-                      href="https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20com%20o%20montador%20de%20m%C3%B3veis%20Vin%C3%ADcius!"
+                      href={getWhatsAppUrl()}
                       onClick={handleWhatsAppClick}
                     >
                       <div className="bg-primary-500 hover:bg-primary-600 text-gray-900 px-8 py-4 rounded-lg font-bold shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105">
