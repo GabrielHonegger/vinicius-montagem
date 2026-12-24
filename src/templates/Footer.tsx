@@ -120,7 +120,7 @@ const Footer = () => {
                     </svg>
                   </div>
                   <div>
-                    <p className="text-gray-900 font-bold text-lg">(79) 9927-0962</p>
+                    <p className="text-gray-900 font-bold text-lg">(79) 99927-0962</p>
                     <p className="text-gray-600 text-sm">WhatsApp</p>
                   </div>
                 </div>
