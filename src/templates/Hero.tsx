@@ -6,7 +6,7 @@ import { Logo } from './Logo';
 const Hero = () => {
   const handleWhatsAppClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault();
-    const url = 'https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis%20com%20Vin%C3%ADcius%20Montagem!';
+    const url = 'https://wa.me/5579999270962?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20montagem.%20Vou%20mandar%20foto%20do%20m%C3%B3vel.';
     if (typeof window !== 'undefined' && (window as any).gtag_report_conversion) {
       (window as any).gtag_report_conversion(url);
     } else {
@@ -79,7 +79,7 @@ const Hero = () => {
         </li>
         <li>
           <Link
-            href="https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis%20com%20Vin%C3%ADcius%20Montagem!"
+            href="https://wa.me/5579999270962?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20montagem.%20Vou%20mandar%20foto%20do%20m%C3%B3vel."
             className="bg-primary-500 hover:bg-primary-600 text-gray-900 px-5 py-2.5 rounded-lg font-bold transition-all duration-300 hover:shadow-lg hover:shadow-primary-500/30 navbar-whatsapp"
             onClick={handleWhatsAppClick}
           >
@@ -153,7 +153,7 @@ const Hero = () => {
         {/* CTA Button */}
         <div className="mb-8">
           <Link 
-            href="https://api.whatsapp.com/send?phone=557999270962&text=Ol%C3%A1!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20montagem%20de%20m%C3%B3veis%20com%20Vin%C3%ADcius%20Montagem!"
+            href="https://wa.me/5579999270962?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20montagem.%20Vou%20mandar%20foto%20do%20m%C3%B3vel."
             onClick={handleWhatsAppClick}
           >
             <div className="inline-flex items-center gap-3 bg-primary-500 hover:bg-primary-600 text-gray-900 px-6 sm:px-8 py-3 sm:py-4 rounded-full font-black text-sm sm:text-base md:text-lg shadow-2xl shadow-primary-500/40 hover:shadow-primary-500/60 transition-all duration-300 hover:scale-105 cursor-pointer group">

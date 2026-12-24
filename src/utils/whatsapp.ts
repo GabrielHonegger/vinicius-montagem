@@ -1,16 +1,3 @@
-const phone = '557999270962';
+const whatsappUrl = 'https://wa.me/5579999270962?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20montagem.%20Vou%20mandar%20foto%20do%20m%C3%B3vel.';
 
-const montadorMoveisMessage =
-  'Olá! Gostaria de um orçamento com o montador de móveis Vinícius!';
-
-const youtubeMessage =
-  'Olá! Vim pelo YouTube e gostaria de um orçamento com o montador de móveis Vinícius!';
-
-export const getWhatsAppUrl = (defaultMessage = montadorMoveisMessage) => {
-  const pathname = typeof window !== 'undefined' ? window.location.pathname : '';
-  const isYoutubeCampaign =
-    pathname.replace(/\/$/, '') === '/montador-de-moveis-youtube';
-  const message = isYoutubeCampaign ? youtubeMessage : defaultMessage;
-
-  return `https://api.whatsapp.com/send?phone=${phone}&text=${encodeURIComponent(message)}`;
-};
+export const getWhatsAppUrl = (_defaultMessage?: string) => whatsappUrl;

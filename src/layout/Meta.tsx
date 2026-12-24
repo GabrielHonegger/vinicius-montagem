@@ -33,10 +33,10 @@ const StructuredData = () => {
       "latitude": -10.9472,
       "longitude": -37.0731
     },
-    "telephone": "(79) 9927-0962",
+    "telephone": "(79) 99927-0962",
     "contactPoint": {
       "@type": "ContactPoint",
-      "telephone": "(79) 9927-0962",
+      "telephone": "(79) 99927-0962",
       "contactType": "customer service",
       "availableLanguage": "Portuguese"
     },
