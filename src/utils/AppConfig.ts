@@ -5,7 +5,7 @@ export const AppConfig = {
   description:
     'Vinícius Montagem em Aracaju SE. Especializado em montagem, desmontagem e remontagem de móveis residenciais e corporativos.',
   locale: 'pt-BR',
-  phone: '(79) 9927-0962',
+  phone: '(79) 99927-0962',
   address:
     'Atendendo Aracaju e toda a região',
   rating: '5.0',
